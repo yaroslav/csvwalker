@@ -6,7 +6,8 @@ name: Release
 # the gates refuse to release a version the changelog does not describe or
 # that is already tagged. Runs what CI runs, publishes to crates.io, then
 # tags vX.Y.Z and creates the GitHub release with that changelog section
-# as its notes. Requires the CARGO_REGISTRY_TOKEN repository secret.
+# as its notes. Publishes via crates.io trusted publishing: no token
+# secret needed.
 
 on:
   workflow_dispatch:
@@ -80,19 +81,23 @@ jobs:
   publish:
     needs: [version, gates, msrv]
     runs-on: ubuntu-latest
-    # The only job that writes.
+    # The only job that writes, and the only one crates.io will trust.
     permissions:
       contents: write # push the tag, create the GitHub release
+      id-token: write # exchange GitHub's OIDC token for a crates.io one
     env:
       VERSION: ${{ needs.version.outputs.version }}
     steps:
       - uses: actions/checkout@v7
       - name: Install toolchain
         run: rustup toolchain install
+      - name: Get a crates.io token
+        id: auth
+        uses: rust-lang/crates-io-auth-action@v1
       - name: Publish to crates.io
         run: cargo publish
         env:
-          CARGO_REGISTRY_TOKEN: ${{ secrets.CARGO_REGISTRY_TOKEN }}
+          CARGO_REGISTRY_TOKEN: ${{ steps.auth.outputs.token }}
       - name: Tag and create the GitHub release from the changelog
         run: |
           .github/workflows/changelog-section.sh "$VERSION" > /tmp/notes.md
