@@ -10,12 +10,12 @@ edition = "2024"
 rust-version = "1.88"
 license = "MIT"
 readme = "README.md"
+repository = "https://github.com/yaroslav/csvwalker"
 documentation = "https://docs.rs/csvwalker"
 keywords = ["csv", "tsv", "large-files", "index", "parser"]
 categories = ["parser-implementations", "encoding", "text-processing"]
 
 exclude = [".github/", ".gitattributes", ".gitignore", "rust-toolchain.toml"]
-publish = false
 
 [dependencies]
 memchr = "2.8.3"
