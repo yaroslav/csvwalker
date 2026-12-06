@@ -1,0 +1,42 @@
+[package]
+name = "csvwalker"
+version = "0.1.0"
+description = """\
+    Read CSV and TSV files of any size without loading them: find the \
+    separator and header, jump to any record at once, and walk the file to \
+    number every record\
+    """
+edition = "2024"
+rust-version = "1.88"
+license = "MIT"
+readme = "README.md"
+documentation = "https://docs.rs/csvwalker"
+keywords = ["csv", "tsv", "large-files", "index", "parser"]
+categories = ["parser-implementations", "encoding", "text-processing"]
+
+exclude = [".github/", ".gitattributes", ".gitignore", "rust-toolchain.toml"]
+publish = false
+
+[dependencies]
+memchr = "2.8.3"
+
+[dev-dependencies]
+criterion = "0.8.2"
+csv = "1.4.0"
+proptest = "1.12.0"
+simd-csv = "0.14.0"
+tempfile = "3.27.0"
+
+[[bench]]
+name = "walk"
+harness = false
+
+[[bench]]
+name = "compare"
+harness = false
+
+# For its own benches only: a crate that depends on it builds with its own
+# profile.
+[profile.release]
+lto = "fat"
+codegen-units = 1

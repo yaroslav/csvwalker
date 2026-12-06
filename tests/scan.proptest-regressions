@@ -1,0 +1,8 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+cc 05924612f02765758716f597f346c1e9321c232a9a15409e8d3181413900b689 # shrinks to separator = 124, bytes = [34, 44, 34, 124, 34, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 44, 34, 34, 44, 44, 44, 44, 44, 44, 44, 44, 34, 34, 10, 34], pieces = [11, 11]
+cc 5ac85935c2b38a5b6ba83b39b38d6fd720c8106fb5e12671b79e569d158dcf0e # shrinks to separator = 44, records = [([("", false), ("👩\u{200d}🔬 000é", true)], false), ([("", false)], false), ([("", false)], false), ([("", false)], false), ([("\n 東京é", false), ("\"\"0東京\r\n", false), ("\"0\"\"\"\"é", false)], true), ([("👩\u{200d}🔬\"\"", false), ("é東京a\"\"", false)], false), ([("東京\"\"", false), (" \"\"0a", false), ("0\r\n\r\n\r\na ", false), ("東京\r\n", false)], false), ([("東京,", false), ("", true), ("\"\r\"\"", false), (",", false), ("\"\"\n", false)], false)], final_line_end = false, pieces = [18, 3, 3, 3, 3, 38, 8, 34, 46, 10]

@@ -1,0 +1,6 @@
+date,item,qty,price
+2026-09-01,Apples,12,0.40
+2026-09-01,Pears,8
+2026-09-02,Plums,20,0.25,discounted
+2026-09-03,Figs
+2026-09-03,Cherries,5,1.10

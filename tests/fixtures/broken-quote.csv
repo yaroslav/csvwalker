@@ -1,0 +1,3001 @@
+id,product,note,price
+1,Desk lamp,warm light,34.90
+2,Bookshelf,"oak finish,129.00
+3,Basket,willow,26.39
+4,Candle,beeswax,33.52
+5,Clock,walnut,40.65
+6,Mirror,round,47.78
+7,Rug,wool,54.91
+8,Vase,glass,61.04
+9,Blanket,linen,68.17
+10,Stool,pine,75.30
+11,Mug,stoneware,82.43
+12,Teapot,cast iron,89.56
+13,Basket,willow,6.69
+14,Candle,beeswax,13.82
+15,Clock,walnut,20.95
+16,Mirror,round,27.08
+17,Rug,wool,34.21
+18,Vase,glass,41.34
+19,Blanket,linen,48.47
+20,Stool,pine,55.60
+21,Mug,stoneware,62.73
+22,Teapot,cast iron,69.86
+23,Basket,willow,76.99
+24,Candle,beeswax,83.12
+25,Clock,walnut,90.25
+26,Mirror,round,7.38
+27,Rug,wool,14.51
+28,Vase,glass,21.64
+29,Blanket,linen,28.77
+30,Stool,pine,35.90
+31,Mug,stoneware,42.03
+32,Teapot,cast iron,49.16
+33,Basket,willow,56.29
+34,Candle,beeswax,63.42
+35,Clock,walnut,70.55
+36,Mirror,round,77.68
+37,Rug,wool,84.81
+38,Vase,glass,91.94
+39,Blanket,linen,8.07
+40,Stool,pine,15.20
+41,Mug,stoneware,22.33
+42,Teapot,cast iron,29.46
+43,Basket,willow,36.59
+44,Candle,beeswax,43.72
+45,Clock,walnut,50.85
+46,Mirror,round,57.98
+47,Rug,wool,64.11
+48,Vase,glass,71.24
+49,Blanket,linen,78.37
+50,Stool,pine,85.50
+51,Mug,stoneware,92.63
+52,Teapot,cast iron,9.76
+53,Basket,willow,16.89
+54,Candle,beeswax,23.02
+55,Clock,walnut,30.15
+56,Mirror,round,37.28
+57,Rug,wool,44.41
+58,Vase,glass,51.54
+59,Blanket,linen,58.67
+60,Stool,pine,65.80
+61,Mug,stoneware,72.93
+62,Teapot,cast iron,79.06
+63,Basket,willow,86.19
+64,Candle,beeswax,93.32
+65,Clock,walnut,10.45
+66,Mirror,round,17.58
+67,Rug,wool,24.71
+68,Vase,glass,31.84
+69,Blanket,linen,38.97
+70,Stool,pine,45.10
+71,Mug,stoneware,52.23
+72,Teapot,cast iron,59.36
+73,Basket,willow,66.49
+74,Candle,beeswax,73.62
+75,Clock,walnut,80.75
+76,Mirror,round,87.88
+77,Rug,wool,94.01
+78,Vase,glass,11.14
+79,Blanket,linen,18.27
+80,Stool,pine,25.40
+81,Mug,stoneware,32.53
+82,Teapot,cast iron,39.66
+83,Basket,willow,46.79
+84,Candle,beeswax,53.92
+85,Clock,walnut,60.05
+86,Mirror,round,67.18
+87,Rug,wool,74.31
+88,Vase,glass,81.44
+89,Blanket,linen,88.57
+90,Stool,pine,5.70
+91,Mug,stoneware,12.83
+92,Teapot,cast iron,19.96
+93,Basket,willow,26.09
+94,Candle,beeswax,33.22
+95,Clock,walnut,40.35
+96,Mirror,round,47.48
+97,Rug,wool,54.61
+98,Vase,glass,61.74
+99,Blanket,linen,68.87
+100,Stool,pine,75.00
+101,Mug,stoneware,82.13
+102,Teapot,cast iron,89.26
+103,Basket,willow,6.39
+104,Candle,beeswax,13.52
+105,Clock,walnut,20.65
+106,Mirror,round,27.78
+107,Rug,wool,34.91
+108,Vase,glass,41.04
+109,Blanket,linen,48.17
+110,Stool,pine,55.30
+111,Mug,stoneware,62.43
+112,Teapot,cast iron,69.56
+113,Basket,willow,76.69
+114,Candle,beeswax,83.82
+115,Clock,walnut,90.95
+116,Mirror,round,7.08
+117,Rug,wool,14.21
+118,Vase,glass,21.34
+119,Blanket,linen,28.47
+120,Stool,pine,35.60
+121,Mug,stoneware,42.73
+122,Teapot,cast iron,49.86
+123,Basket,willow,56.99
+124,Candle,beeswax,63.12
+125,Clock,walnut,70.25
+126,Mirror,round,77.38
+127,Rug,wool,84.51
+128,Vase,glass,91.64
+129,Blanket,linen,8.77
+130,Stool,pine,15.90
+131,Mug,stoneware,22.03
+132,Teapot,cast iron,29.16
+133,Basket,willow,36.29
+134,Candle,beeswax,43.42
+135,Clock,walnut,50.55
+136,Mirror,round,57.68
+137,Rug,wool,64.81
+138,Vase,glass,71.94
+139,Blanket,linen,78.07
+140,Stool,pine,85.20
+141,Mug,stoneware,92.33
+142,Teapot,cast iron,9.46
+143,Basket,willow,16.59
+144,Candle,beeswax,23.72
+145,Clock,walnut,30.85
+146,Mirror,round,37.98
+147,Rug,wool,44.11
+148,Vase,glass,51.24
+149,Blanket,linen,58.37
+150,Stool,pine,65.50
+151,Mug,stoneware,72.63
+152,Teapot,cast iron,79.76
+153,Basket,willow,86.89
+154,Candle,beeswax,93.02
+155,Clock,walnut,10.15
+156,Mirror,round,17.28
+157,Rug,wool,24.41
+158,Vase,glass,31.54
+159,Blanket,linen,38.67
+160,Stool,pine,45.80
+161,Mug,stoneware,52.93
+162,Teapot,cast iron,59.06
+163,Basket,willow,66.19
+164,Candle,beeswax,73.32
+165,Clock,walnut,80.45
+166,Mirror,round,87.58
+167,Rug,wool,94.71
+168,Vase,glass,11.84
+169,Blanket,linen,18.97
+170,Stool,pine,25.10
+171,Mug,stoneware,32.23
+172,Teapot,cast iron,39.36
+173,Basket,willow,46.49
+174,Candle,beeswax,53.62
+175,Clock,walnut,60.75
+176,Mirror,round,67.88
+177,Rug,wool,74.01
+178,Vase,glass,81.14
+179,Blanket,linen,88.27
+180,Stool,pine,5.40
+181,Mug,stoneware,12.53
+182,Teapot,cast iron,19.66
+183,Basket,willow,26.79
+184,Candle,beeswax,33.92
+185,Clock,walnut,40.05
+186,Mirror,round,47.18
+187,Rug,wool,54.31
+188,Vase,glass,61.44
+189,Blanket,linen,68.57
+190,Stool,pine,75.70
+191,Mug,stoneware,82.83
+192,Teapot,cast iron,89.96
+193,Basket,willow,6.09
+194,Candle,beeswax,13.22
+195,Clock,walnut,20.35
+196,Mirror,round,27.48
+197,Rug,wool,34.61
+198,Vase,glass,41.74
+199,Blanket,linen,48.87
+200,Stool,pine,55.00
+201,Mug,stoneware,62.13
+202,Teapot,cast iron,69.26
+203,Basket,willow,76.39
+204,Candle,beeswax,83.52
+205,Clock,walnut,90.65
+206,Mirror,round,7.78
+207,Rug,wool,14.91
+208,Vase,glass,21.04
+209,Blanket,linen,28.17
+210,Stool,pine,35.30
+211,Mug,stoneware,42.43
+212,Teapot,cast iron,49.56
+213,Basket,willow,56.69
+214,Candle,beeswax,63.82
+215,Clock,walnut,70.95
+216,Mirror,round,77.08
+217,Rug,wool,84.21
+218,Vase,glass,91.34
+219,Blanket,linen,8.47
+220,Stool,pine,15.60
+221,Mug,stoneware,22.73
+222,Teapot,cast iron,29.86
+223,Basket,willow,36.99
+224,Candle,beeswax,43.12
+225,Clock,walnut,50.25
+226,Mirror,round,57.38
+227,Rug,wool,64.51
+228,Vase,glass,71.64
+229,Blanket,linen,78.77
+230,Stool,pine,85.90
+231,Mug,stoneware,92.03
+232,Teapot,cast iron,9.16
+233,Basket,willow,16.29
+234,Candle,beeswax,23.42
+235,Clock,walnut,30.55
+236,Mirror,round,37.68
+237,Rug,wool,44.81
+238,Vase,glass,51.94
+239,Blanket,linen,58.07
+240,Stool,pine,65.20
+241,Mug,stoneware,72.33
+242,Teapot,cast iron,79.46
+243,Basket,willow,86.59
+244,Candle,beeswax,93.72
+245,Clock,walnut,10.85
+246,Mirror,round,17.98
+247,Rug,wool,24.11
+248,Vase,glass,31.24
+249,Blanket,linen,38.37
+250,Stool,pine,45.50
+251,Mug,stoneware,52.63
+252,Teapot,cast iron,59.76
+253,Basket,willow,66.89
+254,Candle,beeswax,73.02
+255,Clock,walnut,80.15
+256,Mirror,round,87.28
+257,Rug,wool,94.41
+258,Vase,glass,11.54
+259,Blanket,linen,18.67
+260,Stool,pine,25.80
+261,Mug,stoneware,32.93
+262,Teapot,cast iron,39.06
+263,Basket,willow,46.19
+264,Candle,beeswax,53.32
+265,Clock,walnut,60.45
+266,Mirror,round,67.58
+267,Rug,wool,74.71
+268,Vase,glass,81.84
+269,Blanket,linen,88.97
+270,Stool,pine,5.10
+271,Mug,stoneware,12.23
+272,Teapot,cast iron,19.36
+273,Basket,willow,26.49
+274,Candle,beeswax,33.62
+275,Clock,walnut,40.75
+276,Mirror,round,47.88
+277,Rug,wool,54.01
+278,Vase,glass,61.14
+279,Blanket,linen,68.27
+280,Stool,pine,75.40
+281,Mug,stoneware,82.53
+282,Teapot,cast iron,89.66
+283,Basket,willow,6.79
+284,Candle,beeswax,13.92
+285,Clock,walnut,20.05
+286,Mirror,round,27.18
+287,Rug,wool,34.31
+288,Vase,glass,41.44
+289,Blanket,linen,48.57
+290,Stool,pine,55.70
+291,Mug,stoneware,62.83
+292,Teapot,cast iron,69.96
+293,Basket,willow,76.09
+294,Candle,beeswax,83.22
+295,Clock,walnut,90.35
+296,Mirror,round,7.48
+297,Rug,wool,14.61
+298,Vase,glass,21.74
+299,Blanket,linen,28.87
+300,Stool,pine,35.00
+301,Mug,stoneware,42.13
+302,Teapot,cast iron,49.26
+303,Basket,willow,56.39
+304,Candle,beeswax,63.52
+305,Clock,walnut,70.65
+306,Mirror,round,77.78
+307,Rug,wool,84.91
+308,Vase,glass,91.04
+309,Blanket,linen,8.17
+310,Stool,pine,15.30
+311,Mug,stoneware,22.43
+312,Teapot,cast iron,29.56
+313,Basket,willow,36.69
+314,Candle,beeswax,43.82
+315,Clock,walnut,50.95
+316,Mirror,round,57.08
+317,Rug,wool,64.21
+318,Vase,glass,71.34
+319,Blanket,linen,78.47
+320,Stool,pine,85.60
+321,Mug,stoneware,92.73
+322,Teapot,cast iron,9.86
+323,Basket,willow,16.99
+324,Candle,beeswax,23.12
+325,Clock,walnut,30.25
+326,Mirror,round,37.38
+327,Rug,wool,44.51
+328,Vase,glass,51.64
+329,Blanket,linen,58.77
+330,Stool,pine,65.90
+331,Mug,stoneware,72.03
+332,Teapot,cast iron,79.16
+333,Basket,willow,86.29
+334,Candle,beeswax,93.42
+335,Clock,walnut,10.55
+336,Mirror,round,17.68
+337,Rug,wool,24.81
+338,Vase,glass,31.94
+339,Blanket,linen,38.07
+340,Stool,pine,45.20
+341,Mug,stoneware,52.33
+342,Teapot,cast iron,59.46
+343,Basket,willow,66.59
+344,Candle,beeswax,73.72
+345,Clock,walnut,80.85
+346,Mirror,round,87.98
+347,Rug,wool,94.11
+348,Vase,glass,11.24
+349,Blanket,linen,18.37
+350,Stool,pine,25.50
+351,Mug,stoneware,32.63
+352,Teapot,cast iron,39.76
+353,Basket,willow,46.89
+354,Candle,beeswax,53.02
+355,Clock,walnut,60.15
+356,Mirror,round,67.28
+357,Rug,wool,74.41
+358,Vase,glass,81.54
+359,Blanket,linen,88.67
+360,Stool,pine,5.80
+361,Mug,stoneware,12.93
+362,Teapot,cast iron,19.06
+363,Basket,willow,26.19
+364,Candle,beeswax,33.32
+365,Clock,walnut,40.45
+366,Mirror,round,47.58
+367,Rug,wool,54.71
+368,Vase,glass,61.84
+369,Blanket,linen,68.97
+370,Stool,pine,75.10
+371,Mug,stoneware,82.23
+372,Teapot,cast iron,89.36
+373,Basket,willow,6.49
+374,Candle,beeswax,13.62
+375,Clock,walnut,20.75
+376,Mirror,round,27.88
+377,Rug,wool,34.01
+378,Vase,glass,41.14
+379,Blanket,linen,48.27
+380,Stool,pine,55.40
+381,Mug,stoneware,62.53
+382,Teapot,cast iron,69.66
+383,Basket,willow,76.79
+384,Candle,beeswax,83.92
+385,Clock,walnut,90.05
+386,Mirror,round,7.18
+387,Rug,wool,14.31
+388,Vase,glass,21.44
+389,Blanket,linen,28.57
+390,Stool,pine,35.70
+391,Mug,stoneware,42.83
+392,Teapot,cast iron,49.96
+393,Basket,willow,56.09
+394,Candle,beeswax,63.22
+395,Clock,walnut,70.35
+396,Mirror,round,77.48
+397,Rug,wool,84.61
+398,Vase,glass,91.74
+399,Blanket,linen,8.87
+400,Stool,pine,15.00
+401,Mug,stoneware,22.13
+402,Teapot,cast iron,29.26
+403,Basket,willow,36.39
+404,Candle,beeswax,43.52
+405,Clock,walnut,50.65
+406,Mirror,round,57.78
+407,Rug,wool,64.91
+408,Vase,glass,71.04
+409,Blanket,linen,78.17
+410,Stool,pine,85.30
+411,Mug,stoneware,92.43
+412,Teapot,cast iron,9.56
+413,Basket,willow,16.69
+414,Candle,beeswax,23.82
+415,Clock,walnut,30.95
+416,Mirror,round,37.08
+417,Rug,wool,44.21
+418,Vase,glass,51.34
+419,Blanket,linen,58.47
+420,Stool,pine,65.60
+421,Mug,stoneware,72.73
+422,Teapot,cast iron,79.86
+423,Basket,willow,86.99
+424,Candle,beeswax,93.12
+425,Clock,walnut,10.25
+426,Mirror,round,17.38
+427,Rug,wool,24.51
+428,Vase,glass,31.64
+429,Blanket,linen,38.77
+430,Stool,pine,45.90
+431,Mug,stoneware,52.03
+432,Teapot,cast iron,59.16
+433,Basket,willow,66.29
+434,Candle,beeswax,73.42
+435,Clock,walnut,80.55
+436,Mirror,round,87.68
+437,Rug,wool,94.81
+438,Vase,glass,11.94
+439,Blanket,linen,18.07
+440,Stool,pine,25.20
+441,Mug,stoneware,32.33
+442,Teapot,cast iron,39.46
+443,Basket,willow,46.59
+444,Candle,beeswax,53.72
+445,Clock,walnut,60.85
+446,Mirror,round,67.98
+447,Rug,wool,74.11
+448,Vase,glass,81.24
+449,Blanket,linen,88.37
+450,Stool,pine,5.50
+451,Mug,stoneware,12.63
+452,Teapot,cast iron,19.76
+453,Basket,willow,26.89
+454,Candle,beeswax,33.02
+455,Clock,walnut,40.15
+456,Mirror,round,47.28
+457,Rug,wool,54.41
+458,Vase,glass,61.54
+459,Blanket,linen,68.67
+460,Stool,pine,75.80
+461,Mug,stoneware,82.93
+462,Teapot,cast iron,89.06
+463,Basket,willow,6.19
+464,Candle,beeswax,13.32
+465,Clock,walnut,20.45
+466,Mirror,round,27.58
+467,Rug,wool,34.71
+468,Vase,glass,41.84
+469,Blanket,linen,48.97
+470,Stool,pine,55.10
+471,Mug,stoneware,62.23
+472,Teapot,cast iron,69.36
+473,Basket,willow,76.49
+474,Candle,beeswax,83.62
+475,Clock,walnut,90.75
+476,Mirror,round,7.88
+477,Rug,wool,14.01
+478,Vase,glass,21.14
+479,Blanket,linen,28.27
+480,Stool,pine,35.40
+481,Mug,stoneware,42.53
+482,Teapot,cast iron,49.66
+483,Basket,willow,56.79
+484,Candle,beeswax,63.92
+485,Clock,walnut,70.05
+486,Mirror,round,77.18
+487,Rug,wool,84.31
+488,Vase,glass,91.44
+489,Blanket,linen,8.57
+490,Stool,pine,15.70
+491,Mug,stoneware,22.83
+492,Teapot,cast iron,29.96
+493,Basket,willow,36.09
+494,Candle,beeswax,43.22
+495,Clock,walnut,50.35
+496,Mirror,round,57.48
+497,Rug,wool,64.61
+498,Vase,glass,71.74
+499,Blanket,linen,78.87
+500,Stool,pine,85.00
+501,Mug,stoneware,92.13
+502,Teapot,cast iron,9.26
+503,Basket,willow,16.39
+504,Candle,beeswax,23.52
+505,Clock,walnut,30.65
+506,Mirror,round,37.78
+507,Rug,wool,44.91
+508,Vase,glass,51.04
+509,Blanket,linen,58.17
+510,Stool,pine,65.30
+511,Mug,stoneware,72.43
+512,Teapot,cast iron,79.56
+513,Basket,willow,86.69
+514,Candle,beeswax,93.82
+515,Clock,walnut,10.95
+516,Mirror,round,17.08
+517,Rug,wool,24.21
+518,Vase,glass,31.34
+519,Blanket,linen,38.47
+520,Stool,pine,45.60
+521,Mug,stoneware,52.73
+522,Teapot,cast iron,59.86
+523,Basket,willow,66.99
+524,Candle,beeswax,73.12
+525,Clock,walnut,80.25
+526,Mirror,round,87.38
+527,Rug,wool,94.51
+528,Vase,glass,11.64
+529,Blanket,linen,18.77
+530,Stool,pine,25.90
+531,Mug,stoneware,32.03
+532,Teapot,cast iron,39.16
+533,Basket,willow,46.29
+534,Candle,beeswax,53.42
+535,Clock,walnut,60.55
+536,Mirror,round,67.68
+537,Rug,wool,74.81
+538,Vase,glass,81.94
+539,Blanket,linen,88.07
+540,Stool,pine,5.20
+541,Mug,stoneware,12.33
+542,Teapot,cast iron,19.46
+543,Basket,willow,26.59
+544,Candle,beeswax,33.72
+545,Clock,walnut,40.85
+546,Mirror,round,47.98
+547,Rug,wool,54.11
+548,Vase,glass,61.24
+549,Blanket,linen,68.37
+550,Stool,pine,75.50
+551,Mug,stoneware,82.63
+552,Teapot,cast iron,89.76
+553,Basket,willow,6.89
+554,Candle,beeswax,13.02
+555,Clock,walnut,20.15
+556,Mirror,round,27.28
+557,Rug,wool,34.41
+558,Vase,glass,41.54
+559,Blanket,linen,48.67
+560,Stool,pine,55.80
+561,Mug,stoneware,62.93
+562,Teapot,cast iron,69.06
+563,Basket,willow,76.19
+564,Candle,beeswax,83.32
+565,Clock,walnut,90.45
+566,Mirror,round,7.58
+567,Rug,wool,14.71
+568,Vase,glass,21.84
+569,Blanket,linen,28.97
+570,Stool,pine,35.10
+571,Mug,stoneware,42.23
+572,Teapot,cast iron,49.36
+573,Basket,willow,56.49
+574,Candle,beeswax,63.62
+575,Clock,walnut,70.75
+576,Mirror,round,77.88
+577,Rug,wool,84.01
+578,Vase,glass,91.14
+579,Blanket,linen,8.27
+580,Stool,pine,15.40
+581,Mug,stoneware,22.53
+582,Teapot,cast iron,29.66
+583,Basket,willow,36.79
+584,Candle,beeswax,43.92
+585,Clock,walnut,50.05
+586,Mirror,round,57.18
+587,Rug,wool,64.31
+588,Vase,glass,71.44
+589,Blanket,linen,78.57
+590,Stool,pine,85.70
+591,Mug,stoneware,92.83
+592,Teapot,cast iron,9.96
+593,Basket,willow,16.09
+594,Candle,beeswax,23.22
+595,Clock,walnut,30.35
+596,Mirror,round,37.48
+597,Rug,wool,44.61
+598,Vase,glass,51.74
+599,Blanket,linen,58.87
+600,Stool,pine,65.00
+601,Mug,stoneware,72.13
+602,Teapot,cast iron,79.26
+603,Basket,willow,86.39
+604,Candle,beeswax,93.52
+605,Clock,walnut,10.65
+606,Mirror,round,17.78
+607,Rug,wool,24.91
+608,Vase,glass,31.04
+609,Blanket,linen,38.17
+610,Stool,pine,45.30
+611,Mug,stoneware,52.43
+612,Teapot,cast iron,59.56
+613,Basket,willow,66.69
+614,Candle,beeswax,73.82
+615,Clock,walnut,80.95
+616,Mirror,round,87.08
+617,Rug,wool,94.21
+618,Vase,glass,11.34
+619,Blanket,linen,18.47
+620,Stool,pine,25.60
+621,Mug,stoneware,32.73
+622,Teapot,cast iron,39.86
+623,Basket,willow,46.99
+624,Candle,beeswax,53.12
+625,Clock,walnut,60.25
+626,Mirror,round,67.38
+627,Rug,wool,74.51
+628,Vase,glass,81.64
+629,Blanket,linen,88.77
+630,Stool,pine,5.90
+631,Mug,stoneware,12.03
+632,Teapot,cast iron,19.16
+633,Basket,willow,26.29
+634,Candle,beeswax,33.42
+635,Clock,walnut,40.55
+636,Mirror,round,47.68
+637,Rug,wool,54.81
+638,Vase,glass,61.94
+639,Blanket,linen,68.07
+640,Stool,pine,75.20
+641,Mug,stoneware,82.33
+642,Teapot,cast iron,89.46
+643,Basket,willow,6.59
+644,Candle,beeswax,13.72
+645,Clock,walnut,20.85
+646,Mirror,round,27.98
+647,Rug,wool,34.11
+648,Vase,glass,41.24
+649,Blanket,linen,48.37
+650,Stool,pine,55.50
+651,Mug,stoneware,62.63
+652,Teapot,cast iron,69.76
+653,Basket,willow,76.89
+654,Candle,beeswax,83.02
+655,Clock,walnut,90.15
+656,Mirror,round,7.28
+657,Rug,wool,14.41
+658,Vase,glass,21.54
+659,Blanket,linen,28.67
+660,Stool,pine,35.80
+661,Mug,stoneware,42.93
+662,Teapot,cast iron,49.06
+663,Basket,willow,56.19
+664,Candle,beeswax,63.32
+665,Clock,walnut,70.45
+666,Mirror,round,77.58
+667,Rug,wool,84.71
+668,Vase,glass,91.84
+669,Blanket,linen,8.97
+670,Stool,pine,15.10
+671,Mug,stoneware,22.23
+672,Teapot,cast iron,29.36
+673,Basket,willow,36.49
+674,Candle,beeswax,43.62
+675,Clock,walnut,50.75
+676,Mirror,round,57.88
+677,Rug,wool,64.01
+678,Vase,glass,71.14
+679,Blanket,linen,78.27
+680,Stool,pine,85.40
+681,Mug,stoneware,92.53
+682,Teapot,cast iron,9.66
+683,Basket,willow,16.79
+684,Candle,beeswax,23.92
+685,Clock,walnut,30.05
+686,Mirror,round,37.18
+687,Rug,wool,44.31
+688,Vase,glass,51.44
+689,Blanket,linen,58.57
+690,Stool,pine,65.70
+691,Mug,stoneware,72.83
+692,Teapot,cast iron,79.96
+693,Basket,willow,86.09
+694,Candle,beeswax,93.22
+695,Clock,walnut,10.35
+696,Mirror,round,17.48
+697,Rug,wool,24.61
+698,Vase,glass,31.74
+699,Blanket,linen,38.87
+700,Stool,pine,45.00
+701,Mug,stoneware,52.13
+702,Teapot,cast iron,59.26
+703,Basket,willow,66.39
+704,Candle,beeswax,73.52
+705,Clock,walnut,80.65
+706,Mirror,round,87.78
+707,Rug,wool,94.91
+708,Vase,glass,11.04
+709,Blanket,linen,18.17
+710,Stool,pine,25.30
+711,Mug,stoneware,32.43
+712,Teapot,cast iron,39.56
+713,Basket,willow,46.69
+714,Candle,beeswax,53.82
+715,Clock,walnut,60.95
+716,Mirror,round,67.08
+717,Rug,wool,74.21
+718,Vase,glass,81.34
+719,Blanket,linen,88.47
+720,Stool,pine,5.60
+721,Mug,stoneware,12.73
+722,Teapot,cast iron,19.86
+723,Basket,willow,26.99
+724,Candle,beeswax,33.12
+725,Clock,walnut,40.25
+726,Mirror,round,47.38
+727,Rug,wool,54.51
+728,Vase,glass,61.64
+729,Blanket,linen,68.77
+730,Stool,pine,75.90
+731,Mug,stoneware,82.03
+732,Teapot,cast iron,89.16
+733,Basket,willow,6.29
+734,Candle,beeswax,13.42
+735,Clock,walnut,20.55
+736,Mirror,round,27.68
+737,Rug,wool,34.81
+738,Vase,glass,41.94
+739,Blanket,linen,48.07
+740,Stool,pine,55.20
+741,Mug,stoneware,62.33
+742,Teapot,cast iron,69.46
+743,Basket,willow,76.59
+744,Candle,beeswax,83.72
+745,Clock,walnut,90.85
+746,Mirror,round,7.98
+747,Rug,wool,14.11
+748,Vase,glass,21.24
+749,Blanket,linen,28.37
+750,Stool,pine,35.50
+751,Mug,stoneware,42.63
+752,Teapot,cast iron,49.76
+753,Basket,willow,56.89
+754,Candle,beeswax,63.02
+755,Clock,walnut,70.15
+756,Mirror,round,77.28
+757,Rug,wool,84.41
+758,Vase,glass,91.54
+759,Blanket,linen,8.67
+760,Stool,pine,15.80
+761,Mug,stoneware,22.93
+762,Teapot,cast iron,29.06
+763,Basket,willow,36.19
+764,Candle,beeswax,43.32
+765,Clock,walnut,50.45
+766,Mirror,round,57.58
+767,Rug,wool,64.71
+768,Vase,glass,71.84
+769,Blanket,linen,78.97
+770,Stool,pine,85.10
+771,Mug,stoneware,92.23
+772,Teapot,cast iron,9.36
+773,Basket,willow,16.49
+774,Candle,beeswax,23.62
+775,Clock,walnut,30.75
+776,Mirror,round,37.88
+777,Rug,wool,44.01
+778,Vase,glass,51.14
+779,Blanket,linen,58.27
+780,Stool,pine,65.40
+781,Mug,stoneware,72.53
+782,Teapot,cast iron,79.66
+783,Basket,willow,86.79
+784,Candle,beeswax,93.92
+785,Clock,walnut,10.05
+786,Mirror,round,17.18
+787,Rug,wool,24.31
+788,Vase,glass,31.44
+789,Blanket,linen,38.57
+790,Stool,pine,45.70
+791,Mug,stoneware,52.83
+792,Teapot,cast iron,59.96
+793,Basket,willow,66.09
+794,Candle,beeswax,73.22
+795,Clock,walnut,80.35
+796,Mirror,round,87.48
+797,Rug,wool,94.61
+798,Vase,glass,11.74
+799,Blanket,linen,18.87
+800,Stool,pine,25.00
+801,Mug,stoneware,32.13
+802,Teapot,cast iron,39.26
+803,Basket,willow,46.39
+804,Candle,beeswax,53.52
+805,Clock,walnut,60.65
+806,Mirror,round,67.78
+807,Rug,wool,74.91
+808,Vase,glass,81.04
+809,Blanket,linen,88.17
+810,Stool,pine,5.30
+811,Mug,stoneware,12.43
+812,Teapot,cast iron,19.56
+813,Basket,willow,26.69
+814,Candle,beeswax,33.82
+815,Clock,walnut,40.95
+816,Mirror,round,47.08
+817,Rug,wool,54.21
+818,Vase,glass,61.34
+819,Blanket,linen,68.47
+820,Stool,pine,75.60
+821,Mug,stoneware,82.73
+822,Teapot,cast iron,89.86
+823,Basket,willow,6.99
+824,Candle,beeswax,13.12
+825,Clock,walnut,20.25
+826,Mirror,round,27.38
+827,Rug,wool,34.51
+828,Vase,glass,41.64
+829,Blanket,linen,48.77
+830,Stool,pine,55.90
+831,Mug,stoneware,62.03
+832,Teapot,cast iron,69.16
+833,Basket,willow,76.29
+834,Candle,beeswax,83.42
+835,Clock,walnut,90.55
+836,Mirror,round,7.68
+837,Rug,wool,14.81
+838,Vase,glass,21.94
+839,Blanket,linen,28.07
+840,Stool,pine,35.20
+841,Mug,stoneware,42.33
+842,Teapot,cast iron,49.46
+843,Basket,willow,56.59
+844,Candle,beeswax,63.72
+845,Clock,walnut,70.85
+846,Mirror,round,77.98
+847,Rug,wool,84.11
+848,Vase,glass,91.24
+849,Blanket,linen,8.37
+850,Stool,pine,15.50
+851,Mug,stoneware,22.63
+852,Teapot,cast iron,29.76
+853,Basket,willow,36.89
+854,Candle,beeswax,43.02
+855,Clock,walnut,50.15
+856,Mirror,round,57.28
+857,Rug,wool,64.41
+858,Vase,glass,71.54
+859,Blanket,linen,78.67
+860,Stool,pine,85.80
+861,Mug,stoneware,92.93
+862,Teapot,cast iron,9.06
+863,Basket,willow,16.19
+864,Candle,beeswax,23.32
+865,Clock,walnut,30.45
+866,Mirror,round,37.58
+867,Rug,wool,44.71
+868,Vase,glass,51.84
+869,Blanket,linen,58.97
+870,Stool,pine,65.10
+871,Mug,stoneware,72.23
+872,Teapot,cast iron,79.36
+873,Basket,willow,86.49
+874,Candle,beeswax,93.62
+875,Clock,walnut,10.75
+876,Mirror,round,17.88
+877,Rug,wool,24.01
+878,Vase,glass,31.14
+879,Blanket,linen,38.27
+880,Stool,pine,45.40
+881,Mug,stoneware,52.53
+882,Teapot,cast iron,59.66
+883,Basket,willow,66.79
+884,Candle,beeswax,73.92
+885,Clock,walnut,80.05
+886,Mirror,round,87.18
+887,Rug,wool,94.31
+888,Vase,glass,11.44
+889,Blanket,linen,18.57
+890,Stool,pine,25.70
+891,Mug,stoneware,32.83
+892,Teapot,cast iron,39.96
+893,Basket,willow,46.09
+894,Candle,beeswax,53.22
+895,Clock,walnut,60.35
+896,Mirror,round,67.48
+897,Rug,wool,74.61
+898,Vase,glass,81.74
+899,Blanket,linen,88.87
+900,Stool,pine,5.00
+901,Mug,stoneware,12.13
+902,Teapot,cast iron,19.26
+903,Basket,willow,26.39
+904,Candle,beeswax,33.52
+905,Clock,walnut,40.65
+906,Mirror,round,47.78
+907,Rug,wool,54.91
+908,Vase,glass,61.04
+909,Blanket,linen,68.17
+910,Stool,pine,75.30
+911,Mug,stoneware,82.43
+912,Teapot,cast iron,89.56
+913,Basket,willow,6.69
+914,Candle,beeswax,13.82
+915,Clock,walnut,20.95
+916,Mirror,round,27.08
+917,Rug,wool,34.21
+918,Vase,glass,41.34
+919,Blanket,linen,48.47
+920,Stool,pine,55.60
+921,Mug,stoneware,62.73
+922,Teapot,cast iron,69.86
+923,Basket,willow,76.99
+924,Candle,beeswax,83.12
+925,Clock,walnut,90.25
+926,Mirror,round,7.38
+927,Rug,wool,14.51
+928,Vase,glass,21.64
+929,Blanket,linen,28.77
+930,Stool,pine,35.90
+931,Mug,stoneware,42.03
+932,Teapot,cast iron,49.16
+933,Basket,willow,56.29
+934,Candle,beeswax,63.42
+935,Clock,walnut,70.55
+936,Mirror,round,77.68
+937,Rug,wool,84.81
+938,Vase,glass,91.94
+939,Blanket,linen,8.07
+940,Stool,pine,15.20
+941,Mug,stoneware,22.33
+942,Teapot,cast iron,29.46
+943,Basket,willow,36.59
+944,Candle,beeswax,43.72
+945,Clock,walnut,50.85
+946,Mirror,round,57.98
+947,Rug,wool,64.11
+948,Vase,glass,71.24
+949,Blanket,linen,78.37
+950,Stool,pine,85.50
+951,Mug,stoneware,92.63
+952,Teapot,cast iron,9.76
+953,Basket,willow,16.89
+954,Candle,beeswax,23.02
+955,Clock,walnut,30.15
+956,Mirror,round,37.28
+957,Rug,wool,44.41
+958,Vase,glass,51.54
+959,Blanket,linen,58.67
+960,Stool,pine,65.80
+961,Mug,stoneware,72.93
+962,Teapot,cast iron,79.06
+963,Basket,willow,86.19
+964,Candle,beeswax,93.32
+965,Clock,walnut,10.45
+966,Mirror,round,17.58
+967,Rug,wool,24.71
+968,Vase,glass,31.84
+969,Blanket,linen,38.97
+970,Stool,pine,45.10
+971,Mug,stoneware,52.23
+972,Teapot,cast iron,59.36
+973,Basket,willow,66.49
+974,Candle,beeswax,73.62
+975,Clock,walnut,80.75
+976,Mirror,round,87.88
+977,Rug,wool,94.01
+978,Vase,glass,11.14
+979,Blanket,linen,18.27
+980,Stool,pine,25.40
+981,Mug,stoneware,32.53
+982,Teapot,cast iron,39.66
+983,Basket,willow,46.79
+984,Candle,beeswax,53.92
+985,Clock,walnut,60.05
+986,Mirror,round,67.18
+987,Rug,wool,74.31
+988,Vase,glass,81.44
+989,Blanket,linen,88.57
+990,Stool,pine,5.70
+991,Mug,stoneware,12.83
+992,Teapot,cast iron,19.96
+993,Basket,willow,26.09
+994,Candle,beeswax,33.22
+995,Clock,walnut,40.35
+996,Mirror,round,47.48
+997,Rug,wool,54.61
+998,Vase,glass,61.74
+999,Blanket,linen,68.87
+1000,Stool,pine,75.00
+1001,Mug,stoneware,82.13
+1002,Teapot,cast iron,89.26
+1003,Basket,willow,6.39
+1004,Candle,beeswax,13.52
+1005,Clock,walnut,20.65
+1006,Mirror,round,27.78
+1007,Rug,wool,34.91
+1008,Vase,glass,41.04
+1009,Blanket,linen,48.17
+1010,Stool,pine,55.30
+1011,Mug,stoneware,62.43
+1012,Teapot,cast iron,69.56
+1013,Basket,willow,76.69
+1014,Candle,beeswax,83.82
+1015,Clock,walnut,90.95
+1016,Mirror,round,7.08
+1017,Rug,wool,14.21
+1018,Vase,glass,21.34
+1019,Blanket,linen,28.47
+1020,Stool,pine,35.60
+1021,Mug,stoneware,42.73
+1022,Teapot,cast iron,49.86
+1023,Basket,willow,56.99
+1024,Candle,beeswax,63.12
+1025,Clock,walnut,70.25
+1026,Mirror,round,77.38
+1027,Rug,wool,84.51
+1028,Vase,glass,91.64
+1029,Blanket,linen,8.77
+1030,Stool,pine,15.90
+1031,Mug,stoneware,22.03
+1032,Teapot,cast iron,29.16
+1033,Basket,willow,36.29
+1034,Candle,beeswax,43.42
+1035,Clock,walnut,50.55
+1036,Mirror,round,57.68
+1037,Rug,wool,64.81
+1038,Vase,glass,71.94
+1039,Blanket,linen,78.07
+1040,Stool,pine,85.20
+1041,Mug,stoneware,92.33
+1042,Teapot,cast iron,9.46
+1043,Basket,willow,16.59
+1044,Candle,beeswax,23.72
+1045,Clock,walnut,30.85
+1046,Mirror,round,37.98
+1047,Rug,wool,44.11
+1048,Vase,glass,51.24
+1049,Blanket,linen,58.37
+1050,Stool,pine,65.50
+1051,Mug,stoneware,72.63
+1052,Teapot,cast iron,79.76
+1053,Basket,willow,86.89
+1054,Candle,beeswax,93.02
+1055,Clock,walnut,10.15
+1056,Mirror,round,17.28
+1057,Rug,wool,24.41
+1058,Vase,glass,31.54
+1059,Blanket,linen,38.67
+1060,Stool,pine,45.80
+1061,Mug,stoneware,52.93
+1062,Teapot,cast iron,59.06
+1063,Basket,willow,66.19
+1064,Candle,beeswax,73.32
+1065,Clock,walnut,80.45
+1066,Mirror,round,87.58
+1067,Rug,wool,94.71
+1068,Vase,glass,11.84
+1069,Blanket,linen,18.97
+1070,Stool,pine,25.10
+1071,Mug,stoneware,32.23
+1072,Teapot,cast iron,39.36
+1073,Basket,willow,46.49
+1074,Candle,beeswax,53.62
+1075,Clock,walnut,60.75
+1076,Mirror,round,67.88
+1077,Rug,wool,74.01
+1078,Vase,glass,81.14
+1079,Blanket,linen,88.27
+1080,Stool,pine,5.40
+1081,Mug,stoneware,12.53
+1082,Teapot,cast iron,19.66
+1083,Basket,willow,26.79
+1084,Candle,beeswax,33.92
+1085,Clock,walnut,40.05
+1086,Mirror,round,47.18
+1087,Rug,wool,54.31
+1088,Vase,glass,61.44
+1089,Blanket,linen,68.57
+1090,Stool,pine,75.70
+1091,Mug,stoneware,82.83
+1092,Teapot,cast iron,89.96
+1093,Basket,willow,6.09
+1094,Candle,beeswax,13.22
+1095,Clock,walnut,20.35
+1096,Mirror,round,27.48
+1097,Rug,wool,34.61
+1098,Vase,glass,41.74
+1099,Blanket,linen,48.87
+1100,Stool,pine,55.00
+1101,Mug,stoneware,62.13
+1102,Teapot,cast iron,69.26
+1103,Basket,willow,76.39
+1104,Candle,beeswax,83.52
+1105,Clock,walnut,90.65
+1106,Mirror,round,7.78
+1107,Rug,wool,14.91
+1108,Vase,glass,21.04
+1109,Blanket,linen,28.17
+1110,Stool,pine,35.30
+1111,Mug,stoneware,42.43
+1112,Teapot,cast iron,49.56
+1113,Basket,willow,56.69
+1114,Candle,beeswax,63.82
+1115,Clock,walnut,70.95
+1116,Mirror,round,77.08
+1117,Rug,wool,84.21
+1118,Vase,glass,91.34
+1119,Blanket,linen,8.47
+1120,Stool,pine,15.60
+1121,Mug,stoneware,22.73
+1122,Teapot,cast iron,29.86
+1123,Basket,willow,36.99
+1124,Candle,beeswax,43.12
+1125,Clock,walnut,50.25
+1126,Mirror,round,57.38
+1127,Rug,wool,64.51
+1128,Vase,glass,71.64
+1129,Blanket,linen,78.77
+1130,Stool,pine,85.90
+1131,Mug,stoneware,92.03
+1132,Teapot,cast iron,9.16
+1133,Basket,willow,16.29
+1134,Candle,beeswax,23.42
+1135,Clock,walnut,30.55
+1136,Mirror,round,37.68
+1137,Rug,wool,44.81
+1138,Vase,glass,51.94
+1139,Blanket,linen,58.07
+1140,Stool,pine,65.20
+1141,Mug,stoneware,72.33
+1142,Teapot,cast iron,79.46
+1143,Basket,willow,86.59
+1144,Candle,beeswax,93.72
+1145,Clock,walnut,10.85
+1146,Mirror,round,17.98
+1147,Rug,wool,24.11
+1148,Vase,glass,31.24
+1149,Blanket,linen,38.37
+1150,Stool,pine,45.50
+1151,Mug,stoneware,52.63
+1152,Teapot,cast iron,59.76
+1153,Basket,willow,66.89
+1154,Candle,beeswax,73.02
+1155,Clock,walnut,80.15
+1156,Mirror,round,87.28
+1157,Rug,wool,94.41
+1158,Vase,glass,11.54
+1159,Blanket,linen,18.67
+1160,Stool,pine,25.80
+1161,Mug,stoneware,32.93
+1162,Teapot,cast iron,39.06
+1163,Basket,willow,46.19
+1164,Candle,beeswax,53.32
+1165,Clock,walnut,60.45
+1166,Mirror,round,67.58
+1167,Rug,wool,74.71
+1168,Vase,glass,81.84
+1169,Blanket,linen,88.97
+1170,Stool,pine,5.10
+1171,Mug,stoneware,12.23
+1172,Teapot,cast iron,19.36
+1173,Basket,willow,26.49
+1174,Candle,beeswax,33.62
+1175,Clock,walnut,40.75
+1176,Mirror,round,47.88
+1177,Rug,wool,54.01
+1178,Vase,glass,61.14
+1179,Blanket,linen,68.27
+1180,Stool,pine,75.40
+1181,Mug,stoneware,82.53
+1182,Teapot,cast iron,89.66
+1183,Basket,willow,6.79
+1184,Candle,beeswax,13.92
+1185,Clock,walnut,20.05
+1186,Mirror,round,27.18
+1187,Rug,wool,34.31
+1188,Vase,glass,41.44
+1189,Blanket,linen,48.57
+1190,Stool,pine,55.70
+1191,Mug,stoneware,62.83
+1192,Teapot,cast iron,69.96
+1193,Basket,willow,76.09
+1194,Candle,beeswax,83.22
+1195,Clock,walnut,90.35
+1196,Mirror,round,7.48
+1197,Rug,wool,14.61
+1198,Vase,glass,21.74
+1199,Blanket,linen,28.87
+1200,Stool,pine,35.00
+1201,Mug,stoneware,42.13
+1202,Teapot,cast iron,49.26
+1203,Basket,willow,56.39
+1204,Candle,beeswax,63.52
+1205,Clock,walnut,70.65
+1206,Mirror,round,77.78
+1207,Rug,wool,84.91
+1208,Vase,glass,91.04
+1209,Blanket,linen,8.17
+1210,Stool,pine,15.30
+1211,Mug,stoneware,22.43
+1212,Teapot,cast iron,29.56
+1213,Basket,willow,36.69
+1214,Candle,beeswax,43.82
+1215,Clock,walnut,50.95
+1216,Mirror,round,57.08
+1217,Rug,wool,64.21
+1218,Vase,glass,71.34
+1219,Blanket,linen,78.47
+1220,Stool,pine,85.60
+1221,Mug,stoneware,92.73
+1222,Teapot,cast iron,9.86
+1223,Basket,willow,16.99
+1224,Candle,beeswax,23.12
+1225,Clock,walnut,30.25
+1226,Mirror,round,37.38
+1227,Rug,wool,44.51
+1228,Vase,glass,51.64
+1229,Blanket,linen,58.77
+1230,Stool,pine,65.90
+1231,Mug,stoneware,72.03
+1232,Teapot,cast iron,79.16
+1233,Basket,willow,86.29
+1234,Candle,beeswax,93.42
+1235,Clock,walnut,10.55
+1236,Mirror,round,17.68
+1237,Rug,wool,24.81
+1238,Vase,glass,31.94
+1239,Blanket,linen,38.07
+1240,Stool,pine,45.20
+1241,Mug,stoneware,52.33
+1242,Teapot,cast iron,59.46
+1243,Basket,willow,66.59
+1244,Candle,beeswax,73.72
+1245,Clock,walnut,80.85
+1246,Mirror,round,87.98
+1247,Rug,wool,94.11
+1248,Vase,glass,11.24
+1249,Blanket,linen,18.37
+1250,Stool,pine,25.50
+1251,Mug,stoneware,32.63
+1252,Teapot,cast iron,39.76
+1253,Basket,willow,46.89
+1254,Candle,beeswax,53.02
+1255,Clock,walnut,60.15
+1256,Mirror,round,67.28
+1257,Rug,wool,74.41
+1258,Vase,glass,81.54
+1259,Blanket,linen,88.67
+1260,Stool,pine,5.80
+1261,Mug,stoneware,12.93
+1262,Teapot,cast iron,19.06
+1263,Basket,willow,26.19
+1264,Candle,beeswax,33.32
+1265,Clock,walnut,40.45
+1266,Mirror,round,47.58
+1267,Rug,wool,54.71
+1268,Vase,glass,61.84
+1269,Blanket,linen,68.97
+1270,Stool,pine,75.10
+1271,Mug,stoneware,82.23
+1272,Teapot,cast iron,89.36
+1273,Basket,willow,6.49
+1274,Candle,beeswax,13.62
+1275,Clock,walnut,20.75
+1276,Mirror,round,27.88
+1277,Rug,wool,34.01
+1278,Vase,glass,41.14
+1279,Blanket,linen,48.27
+1280,Stool,pine,55.40
+1281,Mug,stoneware,62.53
+1282,Teapot,cast iron,69.66
+1283,Basket,willow,76.79
+1284,Candle,beeswax,83.92
+1285,Clock,walnut,90.05
+1286,Mirror,round,7.18
+1287,Rug,wool,14.31
+1288,Vase,glass,21.44
+1289,Blanket,linen,28.57
+1290,Stool,pine,35.70
+1291,Mug,stoneware,42.83
+1292,Teapot,cast iron,49.96
+1293,Basket,willow,56.09
+1294,Candle,beeswax,63.22
+1295,Clock,walnut,70.35
+1296,Mirror,round,77.48
+1297,Rug,wool,84.61
+1298,Vase,glass,91.74
+1299,Blanket,linen,8.87
+1300,Stool,pine,15.00
+1301,Mug,stoneware,22.13
+1302,Teapot,cast iron,29.26
+1303,Basket,willow,36.39
+1304,Candle,beeswax,43.52
+1305,Clock,walnut,50.65
+1306,Mirror,round,57.78
+1307,Rug,wool,64.91
+1308,Vase,glass,71.04
+1309,Blanket,linen,78.17
+1310,Stool,pine,85.30
+1311,Mug,stoneware,92.43
+1312,Teapot,cast iron,9.56
+1313,Basket,willow,16.69
+1314,Candle,beeswax,23.82
+1315,Clock,walnut,30.95
+1316,Mirror,round,37.08
+1317,Rug,wool,44.21
+1318,Vase,glass,51.34
+1319,Blanket,linen,58.47
+1320,Stool,pine,65.60
+1321,Mug,stoneware,72.73
+1322,Teapot,cast iron,79.86
+1323,Basket,willow,86.99
+1324,Candle,beeswax,93.12
+1325,Clock,walnut,10.25
+1326,Mirror,round,17.38
+1327,Rug,wool,24.51
+1328,Vase,glass,31.64
+1329,Blanket,linen,38.77
+1330,Stool,pine,45.90
+1331,Mug,stoneware,52.03
+1332,Teapot,cast iron,59.16
+1333,Basket,willow,66.29
+1334,Candle,beeswax,73.42
+1335,Clock,walnut,80.55
+1336,Mirror,round,87.68
+1337,Rug,wool,94.81
+1338,Vase,glass,11.94
+1339,Blanket,linen,18.07
+1340,Stool,pine,25.20
+1341,Mug,stoneware,32.33
+1342,Teapot,cast iron,39.46
+1343,Basket,willow,46.59
+1344,Candle,beeswax,53.72
+1345,Clock,walnut,60.85
+1346,Mirror,round,67.98
+1347,Rug,wool,74.11
+1348,Vase,glass,81.24
+1349,Blanket,linen,88.37
+1350,Stool,pine,5.50
+1351,Mug,stoneware,12.63
+1352,Teapot,cast iron,19.76
+1353,Basket,willow,26.89
+1354,Candle,beeswax,33.02
+1355,Clock,walnut,40.15
+1356,Mirror,round,47.28
+1357,Rug,wool,54.41
+1358,Vase,glass,61.54
+1359,Blanket,linen,68.67
+1360,Stool,pine,75.80
+1361,Mug,stoneware,82.93
+1362,Teapot,cast iron,89.06
+1363,Basket,willow,6.19
+1364,Candle,beeswax,13.32
+1365,Clock,walnut,20.45
+1366,Mirror,round,27.58
+1367,Rug,wool,34.71
+1368,Vase,glass,41.84
+1369,Blanket,linen,48.97
+1370,Stool,pine,55.10
+1371,Mug,stoneware,62.23
+1372,Teapot,cast iron,69.36
+1373,Basket,willow,76.49
+1374,Candle,beeswax,83.62
+1375,Clock,walnut,90.75
+1376,Mirror,round,7.88
+1377,Rug,wool,14.01
+1378,Vase,glass,21.14
+1379,Blanket,linen,28.27
+1380,Stool,pine,35.40
+1381,Mug,stoneware,42.53
+1382,Teapot,cast iron,49.66
+1383,Basket,willow,56.79
+1384,Candle,beeswax,63.92
+1385,Clock,walnut,70.05
+1386,Mirror,round,77.18
+1387,Rug,wool,84.31
+1388,Vase,glass,91.44
+1389,Blanket,linen,8.57
+1390,Stool,pine,15.70
+1391,Mug,stoneware,22.83
+1392,Teapot,cast iron,29.96
+1393,Basket,willow,36.09
+1394,Candle,beeswax,43.22
+1395,Clock,walnut,50.35
+1396,Mirror,round,57.48
+1397,Rug,wool,64.61
+1398,Vase,glass,71.74
+1399,Blanket,linen,78.87
+1400,Stool,pine,85.00
+1401,Mug,stoneware,92.13
+1402,Teapot,cast iron,9.26
+1403,Basket,willow,16.39
+1404,Candle,beeswax,23.52
+1405,Clock,walnut,30.65
+1406,Mirror,round,37.78
+1407,Rug,wool,44.91
+1408,Vase,glass,51.04
+1409,Blanket,linen,58.17
+1410,Stool,pine,65.30
+1411,Mug,stoneware,72.43
+1412,Teapot,cast iron,79.56
+1413,Basket,willow,86.69
+1414,Candle,beeswax,93.82
+1415,Clock,walnut,10.95
+1416,Mirror,round,17.08
+1417,Rug,wool,24.21
+1418,Vase,glass,31.34
+1419,Blanket,linen,38.47
+1420,Stool,pine,45.60
+1421,Mug,stoneware,52.73
+1422,Teapot,cast iron,59.86
+1423,Basket,willow,66.99
+1424,Candle,beeswax,73.12
+1425,Clock,walnut,80.25
+1426,Mirror,round,87.38
+1427,Rug,wool,94.51
+1428,Vase,glass,11.64
+1429,Blanket,linen,18.77
+1430,Stool,pine,25.90
+1431,Mug,stoneware,32.03
+1432,Teapot,cast iron,39.16
+1433,Basket,willow,46.29
+1434,Candle,beeswax,53.42
+1435,Clock,walnut,60.55
+1436,Mirror,round,67.68
+1437,Rug,wool,74.81
+1438,Vase,glass,81.94
+1439,Blanket,linen,88.07
+1440,Stool,pine,5.20
+1441,Mug,stoneware,12.33
+1442,Teapot,cast iron,19.46
+1443,Basket,willow,26.59
+1444,Candle,beeswax,33.72
+1445,Clock,walnut,40.85
+1446,Mirror,round,47.98
+1447,Rug,wool,54.11
+1448,Vase,glass,61.24
+1449,Blanket,linen,68.37
+1450,Stool,pine,75.50
+1451,Mug,stoneware,82.63
+1452,Teapot,cast iron,89.76
+1453,Basket,willow,6.89
+1454,Candle,beeswax,13.02
+1455,Clock,walnut,20.15
+1456,Mirror,round,27.28
+1457,Rug,wool,34.41
+1458,Vase,glass,41.54
+1459,Blanket,linen,48.67
+1460,Stool,pine,55.80
+1461,Mug,stoneware,62.93
+1462,Teapot,cast iron,69.06
+1463,Basket,willow,76.19
+1464,Candle,beeswax,83.32
+1465,Clock,walnut,90.45
+1466,Mirror,round,7.58
+1467,Rug,wool,14.71
+1468,Vase,glass,21.84
+1469,Blanket,linen,28.97
+1470,Stool,pine,35.10
+1471,Mug,stoneware,42.23
+1472,Teapot,cast iron,49.36
+1473,Basket,willow,56.49
+1474,Candle,beeswax,63.62
+1475,Clock,walnut,70.75
+1476,Mirror,round,77.88
+1477,Rug,wool,84.01
+1478,Vase,glass,91.14
+1479,Blanket,linen,8.27
+1480,Stool,pine,15.40
+1481,Mug,stoneware,22.53
+1482,Teapot,cast iron,29.66
+1483,Basket,willow,36.79
+1484,Candle,beeswax,43.92
+1485,Clock,walnut,50.05
+1486,Mirror,round,57.18
+1487,Rug,wool,64.31
+1488,Vase,glass,71.44
+1489,Blanket,linen,78.57
+1490,Stool,pine,85.70
+1491,Mug,stoneware,92.83
+1492,Teapot,cast iron,9.96
+1493,Basket,willow,16.09
+1494,Candle,beeswax,23.22
+1495,Clock,walnut,30.35
+1496,Mirror,round,37.48
+1497,Rug,wool,44.61
+1498,Vase,glass,51.74
+1499,Blanket,linen,58.87
+1500,Stool,pine,65.00
+1501,Mug,stoneware,72.13
+1502,Teapot,cast iron,79.26
+1503,Basket,willow,86.39
+1504,Candle,beeswax,93.52
+1505,Clock,walnut,10.65
+1506,Mirror,round,17.78
+1507,Rug,wool,24.91
+1508,Vase,glass,31.04
+1509,Blanket,linen,38.17
+1510,Stool,pine,45.30
+1511,Mug,stoneware,52.43
+1512,Teapot,cast iron,59.56
+1513,Basket,willow,66.69
+1514,Candle,beeswax,73.82
+1515,Clock,walnut,80.95
+1516,Mirror,round,87.08
+1517,Rug,wool,94.21
+1518,Vase,glass,11.34
+1519,Blanket,linen,18.47
+1520,Stool,pine,25.60
+1521,Mug,stoneware,32.73
+1522,Teapot,cast iron,39.86
+1523,Basket,willow,46.99
+1524,Candle,beeswax,53.12
+1525,Clock,walnut,60.25
+1526,Mirror,round,67.38
+1527,Rug,wool,74.51
+1528,Vase,glass,81.64
+1529,Blanket,linen,88.77
+1530,Stool,pine,5.90
+1531,Mug,stoneware,12.03
+1532,Teapot,cast iron,19.16
+1533,Basket,willow,26.29
+1534,Candle,beeswax,33.42
+1535,Clock,walnut,40.55
+1536,Mirror,round,47.68
+1537,Rug,wool,54.81
+1538,Vase,glass,61.94
+1539,Blanket,linen,68.07
+1540,Stool,pine,75.20
+1541,Mug,stoneware,82.33
+1542,Teapot,cast iron,89.46
+1543,Basket,willow,6.59
+1544,Candle,beeswax,13.72
+1545,Clock,walnut,20.85
+1546,Mirror,round,27.98
+1547,Rug,wool,34.11
+1548,Vase,glass,41.24
+1549,Blanket,linen,48.37
+1550,Stool,pine,55.50
+1551,Mug,stoneware,62.63
+1552,Teapot,cast iron,69.76
+1553,Basket,willow,76.89
+1554,Candle,beeswax,83.02
+1555,Clock,walnut,90.15
+1556,Mirror,round,7.28
+1557,Rug,wool,14.41
+1558,Vase,glass,21.54
+1559,Blanket,linen,28.67
+1560,Stool,pine,35.80
+1561,Mug,stoneware,42.93
+1562,Teapot,cast iron,49.06
+1563,Basket,willow,56.19
+1564,Candle,beeswax,63.32
+1565,Clock,walnut,70.45
+1566,Mirror,round,77.58
+1567,Rug,wool,84.71
+1568,Vase,glass,91.84
+1569,Blanket,linen,8.97
+1570,Stool,pine,15.10
+1571,Mug,stoneware,22.23
+1572,Teapot,cast iron,29.36
+1573,Basket,willow,36.49
+1574,Candle,beeswax,43.62
+1575,Clock,walnut,50.75
+1576,Mirror,round,57.88
+1577,Rug,wool,64.01
+1578,Vase,glass,71.14
+1579,Blanket,linen,78.27
+1580,Stool,pine,85.40
+1581,Mug,stoneware,92.53
+1582,Teapot,cast iron,9.66
+1583,Basket,willow,16.79
+1584,Candle,beeswax,23.92
+1585,Clock,walnut,30.05
+1586,Mirror,round,37.18
+1587,Rug,wool,44.31
+1588,Vase,glass,51.44
+1589,Blanket,linen,58.57
+1590,Stool,pine,65.70
+1591,Mug,stoneware,72.83
+1592,Teapot,cast iron,79.96
+1593,Basket,willow,86.09
+1594,Candle,beeswax,93.22
+1595,Clock,walnut,10.35
+1596,Mirror,round,17.48
+1597,Rug,wool,24.61
+1598,Vase,glass,31.74
+1599,Blanket,linen,38.87
+1600,Stool,pine,45.00
+1601,Mug,stoneware,52.13
+1602,Teapot,cast iron,59.26
+1603,Basket,willow,66.39
+1604,Candle,beeswax,73.52
+1605,Clock,walnut,80.65
+1606,Mirror,round,87.78
+1607,Rug,wool,94.91
+1608,Vase,glass,11.04
+1609,Blanket,linen,18.17
+1610,Stool,pine,25.30
+1611,Mug,stoneware,32.43
+1612,Teapot,cast iron,39.56
+1613,Basket,willow,46.69
+1614,Candle,beeswax,53.82
+1615,Clock,walnut,60.95
+1616,Mirror,round,67.08
+1617,Rug,wool,74.21
+1618,Vase,glass,81.34
+1619,Blanket,linen,88.47
+1620,Stool,pine,5.60
+1621,Mug,stoneware,12.73
+1622,Teapot,cast iron,19.86
+1623,Basket,willow,26.99
+1624,Candle,beeswax,33.12
+1625,Clock,walnut,40.25
+1626,Mirror,round,47.38
+1627,Rug,wool,54.51
+1628,Vase,glass,61.64
+1629,Blanket,linen,68.77
+1630,Stool,pine,75.90
+1631,Mug,stoneware,82.03
+1632,Teapot,cast iron,89.16
+1633,Basket,willow,6.29
+1634,Candle,beeswax,13.42
+1635,Clock,walnut,20.55
+1636,Mirror,round,27.68
+1637,Rug,wool,34.81
+1638,Vase,glass,41.94
+1639,Blanket,linen,48.07
+1640,Stool,pine,55.20
+1641,Mug,stoneware,62.33
+1642,Teapot,cast iron,69.46
+1643,Basket,willow,76.59
+1644,Candle,beeswax,83.72
+1645,Clock,walnut,90.85
+1646,Mirror,round,7.98
+1647,Rug,wool,14.11
+1648,Vase,glass,21.24
+1649,Blanket,linen,28.37
+1650,Stool,pine,35.50
+1651,Mug,stoneware,42.63
+1652,Teapot,cast iron,49.76
+1653,Basket,willow,56.89
+1654,Candle,beeswax,63.02
+1655,Clock,walnut,70.15
+1656,Mirror,round,77.28
+1657,Rug,wool,84.41
+1658,Vase,glass,91.54
+1659,Blanket,linen,8.67
+1660,Stool,pine,15.80
+1661,Mug,stoneware,22.93
+1662,Teapot,cast iron,29.06
+1663,Basket,willow,36.19
+1664,Candle,beeswax,43.32
+1665,Clock,walnut,50.45
+1666,Mirror,round,57.58
+1667,Rug,wool,64.71
+1668,Vase,glass,71.84
+1669,Blanket,linen,78.97
+1670,Stool,pine,85.10
+1671,Mug,stoneware,92.23
+1672,Teapot,cast iron,9.36
+1673,Basket,willow,16.49
+1674,Candle,beeswax,23.62
+1675,Clock,walnut,30.75
+1676,Mirror,round,37.88
+1677,Rug,wool,44.01
+1678,Vase,glass,51.14
+1679,Blanket,linen,58.27
+1680,Stool,pine,65.40
+1681,Mug,stoneware,72.53
+1682,Teapot,cast iron,79.66
+1683,Basket,willow,86.79
+1684,Candle,beeswax,93.92
+1685,Clock,walnut,10.05
+1686,Mirror,round,17.18
+1687,Rug,wool,24.31
+1688,Vase,glass,31.44
+1689,Blanket,linen,38.57
+1690,Stool,pine,45.70
+1691,Mug,stoneware,52.83
+1692,Teapot,cast iron,59.96
+1693,Basket,willow,66.09
+1694,Candle,beeswax,73.22
+1695,Clock,walnut,80.35
+1696,Mirror,round,87.48
+1697,Rug,wool,94.61
+1698,Vase,glass,11.74
+1699,Blanket,linen,18.87
+1700,Stool,pine,25.00
+1701,Mug,stoneware,32.13
+1702,Teapot,cast iron,39.26
+1703,Basket,willow,46.39
+1704,Candle,beeswax,53.52
+1705,Clock,walnut,60.65
+1706,Mirror,round,67.78
+1707,Rug,wool,74.91
+1708,Vase,glass,81.04
+1709,Blanket,linen,88.17
+1710,Stool,pine,5.30
+1711,Mug,stoneware,12.43
+1712,Teapot,cast iron,19.56
+1713,Basket,willow,26.69
+1714,Candle,beeswax,33.82
+1715,Clock,walnut,40.95
+1716,Mirror,round,47.08
+1717,Rug,wool,54.21
+1718,Vase,glass,61.34
+1719,Blanket,linen,68.47
+1720,Stool,pine,75.60
+1721,Mug,stoneware,82.73
+1722,Teapot,cast iron,89.86
+1723,Basket,willow,6.99
+1724,Candle,beeswax,13.12
+1725,Clock,walnut,20.25
+1726,Mirror,round,27.38
+1727,Rug,wool,34.51
+1728,Vase,glass,41.64
+1729,Blanket,linen,48.77
+1730,Stool,pine,55.90
+1731,Mug,stoneware,62.03
+1732,Teapot,cast iron,69.16
+1733,Basket,willow,76.29
+1734,Candle,beeswax,83.42
+1735,Clock,walnut,90.55
+1736,Mirror,round,7.68
+1737,Rug,wool,14.81
+1738,Vase,glass,21.94
+1739,Blanket,linen,28.07
+1740,Stool,pine,35.20
+1741,Mug,stoneware,42.33
+1742,Teapot,cast iron,49.46
+1743,Basket,willow,56.59
+1744,Candle,beeswax,63.72
+1745,Clock,walnut,70.85
+1746,Mirror,round,77.98
+1747,Rug,wool,84.11
+1748,Vase,glass,91.24
+1749,Blanket,linen,8.37
+1750,Stool,pine,15.50
+1751,Mug,stoneware,22.63
+1752,Teapot,cast iron,29.76
+1753,Basket,willow,36.89
+1754,Candle,beeswax,43.02
+1755,Clock,walnut,50.15
+1756,Mirror,round,57.28
+1757,Rug,wool,64.41
+1758,Vase,glass,71.54
+1759,Blanket,linen,78.67
+1760,Stool,pine,85.80
+1761,Mug,stoneware,92.93
+1762,Teapot,cast iron,9.06
+1763,Basket,willow,16.19
+1764,Candle,beeswax,23.32
+1765,Clock,walnut,30.45
+1766,Mirror,round,37.58
+1767,Rug,wool,44.71
+1768,Vase,glass,51.84
+1769,Blanket,linen,58.97
+1770,Stool,pine,65.10
+1771,Mug,stoneware,72.23
+1772,Teapot,cast iron,79.36
+1773,Basket,willow,86.49
+1774,Candle,beeswax,93.62
+1775,Clock,walnut,10.75
+1776,Mirror,round,17.88
+1777,Rug,wool,24.01
+1778,Vase,glass,31.14
+1779,Blanket,linen,38.27
+1780,Stool,pine,45.40
+1781,Mug,stoneware,52.53
+1782,Teapot,cast iron,59.66
+1783,Basket,willow,66.79
+1784,Candle,beeswax,73.92
+1785,Clock,walnut,80.05
+1786,Mirror,round,87.18
+1787,Rug,wool,94.31
+1788,Vase,glass,11.44
+1789,Blanket,linen,18.57
+1790,Stool,pine,25.70
+1791,Mug,stoneware,32.83
+1792,Teapot,cast iron,39.96
+1793,Basket,willow,46.09
+1794,Candle,beeswax,53.22
+1795,Clock,walnut,60.35
+1796,Mirror,round,67.48
+1797,Rug,wool,74.61
+1798,Vase,glass,81.74
+1799,Blanket,linen,88.87
+1800,Stool,pine,5.00
+1801,Mug,stoneware,12.13
+1802,Teapot,cast iron,19.26
+1803,Basket,willow,26.39
+1804,Candle,beeswax,33.52
+1805,Clock,walnut,40.65
+1806,Mirror,round,47.78
+1807,Rug,wool,54.91
+1808,Vase,glass,61.04
+1809,Blanket,linen,68.17
+1810,Stool,pine,75.30
+1811,Mug,stoneware,82.43
+1812,Teapot,cast iron,89.56
+1813,Basket,willow,6.69
+1814,Candle,beeswax,13.82
+1815,Clock,walnut,20.95
+1816,Mirror,round,27.08
+1817,Rug,wool,34.21
+1818,Vase,glass,41.34
+1819,Blanket,linen,48.47
+1820,Stool,pine,55.60
+1821,Mug,stoneware,62.73
+1822,Teapot,cast iron,69.86
+1823,Basket,willow,76.99
+1824,Candle,beeswax,83.12
+1825,Clock,walnut,90.25
+1826,Mirror,round,7.38
+1827,Rug,wool,14.51
+1828,Vase,glass,21.64
+1829,Blanket,linen,28.77
+1830,Stool,pine,35.90
+1831,Mug,stoneware,42.03
+1832,Teapot,cast iron,49.16
+1833,Basket,willow,56.29
+1834,Candle,beeswax,63.42
+1835,Clock,walnut,70.55
+1836,Mirror,round,77.68
+1837,Rug,wool,84.81
+1838,Vase,glass,91.94
+1839,Blanket,linen,8.07
+1840,Stool,pine,15.20
+1841,Mug,stoneware,22.33
+1842,Teapot,cast iron,29.46
+1843,Basket,willow,36.59
+1844,Candle,beeswax,43.72
+1845,Clock,walnut,50.85
+1846,Mirror,round,57.98
+1847,Rug,wool,64.11
+1848,Vase,glass,71.24
+1849,Blanket,linen,78.37
+1850,Stool,pine,85.50
+1851,Mug,stoneware,92.63
+1852,Teapot,cast iron,9.76
+1853,Basket,willow,16.89
+1854,Candle,beeswax,23.02
+1855,Clock,walnut,30.15
+1856,Mirror,round,37.28
+1857,Rug,wool,44.41
+1858,Vase,glass,51.54
+1859,Blanket,linen,58.67
+1860,Stool,pine,65.80
+1861,Mug,stoneware,72.93
+1862,Teapot,cast iron,79.06
+1863,Basket,willow,86.19
+1864,Candle,beeswax,93.32
+1865,Clock,walnut,10.45
+1866,Mirror,round,17.58
+1867,Rug,wool,24.71
+1868,Vase,glass,31.84
+1869,Blanket,linen,38.97
+1870,Stool,pine,45.10
+1871,Mug,stoneware,52.23
+1872,Teapot,cast iron,59.36
+1873,Basket,willow,66.49
+1874,Candle,beeswax,73.62
+1875,Clock,walnut,80.75
+1876,Mirror,round,87.88
+1877,Rug,wool,94.01
+1878,Vase,glass,11.14
+1879,Blanket,linen,18.27
+1880,Stool,pine,25.40
+1881,Mug,stoneware,32.53
+1882,Teapot,cast iron,39.66
+1883,Basket,willow,46.79
+1884,Candle,beeswax,53.92
+1885,Clock,walnut,60.05
+1886,Mirror,round,67.18
+1887,Rug,wool,74.31
+1888,Vase,glass,81.44
+1889,Blanket,linen,88.57
+1890,Stool,pine,5.70
+1891,Mug,stoneware,12.83
+1892,Teapot,cast iron,19.96
+1893,Basket,willow,26.09
+1894,Candle,beeswax,33.22
+1895,Clock,walnut,40.35
+1896,Mirror,round,47.48
+1897,Rug,wool,54.61
+1898,Vase,glass,61.74
+1899,Blanket,linen,68.87
+1900,Stool,pine,75.00
+1901,Mug,stoneware,82.13
+1902,Teapot,cast iron,89.26
+1903,Basket,willow,6.39
+1904,Candle,beeswax,13.52
+1905,Clock,walnut,20.65
+1906,Mirror,round,27.78
+1907,Rug,wool,34.91
+1908,Vase,glass,41.04
+1909,Blanket,linen,48.17
+1910,Stool,pine,55.30
+1911,Mug,stoneware,62.43
+1912,Teapot,cast iron,69.56
+1913,Basket,willow,76.69
+1914,Candle,beeswax,83.82
+1915,Clock,walnut,90.95
+1916,Mirror,round,7.08
+1917,Rug,wool,14.21
+1918,Vase,glass,21.34
+1919,Blanket,linen,28.47
+1920,Stool,pine,35.60
+1921,Mug,stoneware,42.73
+1922,Teapot,cast iron,49.86
+1923,Basket,willow,56.99
+1924,Candle,beeswax,63.12
+1925,Clock,walnut,70.25
+1926,Mirror,round,77.38
+1927,Rug,wool,84.51
+1928,Vase,glass,91.64
+1929,Blanket,linen,8.77
+1930,Stool,pine,15.90
+1931,Mug,stoneware,22.03
+1932,Teapot,cast iron,29.16
+1933,Basket,willow,36.29
+1934,Candle,beeswax,43.42
+1935,Clock,walnut,50.55
+1936,Mirror,round,57.68
+1937,Rug,wool,64.81
+1938,Vase,glass,71.94
+1939,Blanket,linen,78.07
+1940,Stool,pine,85.20
+1941,Mug,stoneware,92.33
+1942,Teapot,cast iron,9.46
+1943,Basket,willow,16.59
+1944,Candle,beeswax,23.72
+1945,Clock,walnut,30.85
+1946,Mirror,round,37.98
+1947,Rug,wool,44.11
+1948,Vase,glass,51.24
+1949,Blanket,linen,58.37
+1950,Stool,pine,65.50
+1951,Mug,stoneware,72.63
+1952,Teapot,cast iron,79.76
+1953,Basket,willow,86.89
+1954,Candle,beeswax,93.02
+1955,Clock,walnut,10.15
+1956,Mirror,round,17.28
+1957,Rug,wool,24.41
+1958,Vase,glass,31.54
+1959,Blanket,linen,38.67
+1960,Stool,pine,45.80
+1961,Mug,stoneware,52.93
+1962,Teapot,cast iron,59.06
+1963,Basket,willow,66.19
+1964,Candle,beeswax,73.32
+1965,Clock,walnut,80.45
+1966,Mirror,round,87.58
+1967,Rug,wool,94.71
+1968,Vase,glass,11.84
+1969,Blanket,linen,18.97
+1970,Stool,pine,25.10
+1971,Mug,stoneware,32.23
+1972,Teapot,cast iron,39.36
+1973,Basket,willow,46.49
+1974,Candle,beeswax,53.62
+1975,Clock,walnut,60.75
+1976,Mirror,round,67.88
+1977,Rug,wool,74.01
+1978,Vase,glass,81.14
+1979,Blanket,linen,88.27
+1980,Stool,pine,5.40
+1981,Mug,stoneware,12.53
+1982,Teapot,cast iron,19.66
+1983,Basket,willow,26.79
+1984,Candle,beeswax,33.92
+1985,Clock,walnut,40.05
+1986,Mirror,round,47.18
+1987,Rug,wool,54.31
+1988,Vase,glass,61.44
+1989,Blanket,linen,68.57
+1990,Stool,pine,75.70
+1991,Mug,stoneware,82.83
+1992,Teapot,cast iron,89.96
+1993,Basket,willow,6.09
+1994,Candle,beeswax,13.22
+1995,Clock,walnut,20.35
+1996,Mirror,round,27.48
+1997,Rug,wool,34.61
+1998,Vase,glass,41.74
+1999,Blanket,linen,48.87
+2000,Stool,pine,55.00
+2001,Mug,stoneware,62.13
+2002,Teapot,cast iron,69.26
+2003,Basket,willow,76.39
+2004,Candle,beeswax,83.52
+2005,Clock,walnut,90.65
+2006,Mirror,round,7.78
+2007,Rug,wool,14.91
+2008,Vase,glass,21.04
+2009,Blanket,linen,28.17
+2010,Stool,pine,35.30
+2011,Mug,stoneware,42.43
+2012,Teapot,cast iron,49.56
+2013,Basket,willow,56.69
+2014,Candle,beeswax,63.82
+2015,Clock,walnut,70.95
+2016,Mirror,round,77.08
+2017,Rug,wool,84.21
+2018,Vase,glass,91.34
+2019,Blanket,linen,8.47
+2020,Stool,pine,15.60
+2021,Mug,stoneware,22.73
+2022,Teapot,cast iron,29.86
+2023,Basket,willow,36.99
+2024,Candle,beeswax,43.12
+2025,Clock,walnut,50.25
+2026,Mirror,round,57.38
+2027,Rug,wool,64.51
+2028,Vase,glass,71.64
+2029,Blanket,linen,78.77
+2030,Stool,pine,85.90
+2031,Mug,stoneware,92.03
+2032,Teapot,cast iron,9.16
+2033,Basket,willow,16.29
+2034,Candle,beeswax,23.42
+2035,Clock,walnut,30.55
+2036,Mirror,round,37.68
+2037,Rug,wool,44.81
+2038,Vase,glass,51.94
+2039,Blanket,linen,58.07
+2040,Stool,pine,65.20
+2041,Mug,stoneware,72.33
+2042,Teapot,cast iron,79.46
+2043,Basket,willow,86.59
+2044,Candle,beeswax,93.72
+2045,Clock,walnut,10.85
+2046,Mirror,round,17.98
+2047,Rug,wool,24.11
+2048,Vase,glass,31.24
+2049,Blanket,linen,38.37
+2050,Stool,pine,45.50
+2051,Mug,stoneware,52.63
+2052,Teapot,cast iron,59.76
+2053,Basket,willow,66.89
+2054,Candle,beeswax,73.02
+2055,Clock,walnut,80.15
+2056,Mirror,round,87.28
+2057,Rug,wool,94.41
+2058,Vase,glass,11.54
+2059,Blanket,linen,18.67
+2060,Stool,pine,25.80
+2061,Mug,stoneware,32.93
+2062,Teapot,cast iron,39.06
+2063,Basket,willow,46.19
+2064,Candle,beeswax,53.32
+2065,Clock,walnut,60.45
+2066,Mirror,round,67.58
+2067,Rug,wool,74.71
+2068,Vase,glass,81.84
+2069,Blanket,linen,88.97
+2070,Stool,pine,5.10
+2071,Mug,stoneware,12.23
+2072,Teapot,cast iron,19.36
+2073,Basket,willow,26.49
+2074,Candle,beeswax,33.62
+2075,Clock,walnut,40.75
+2076,Mirror,round,47.88
+2077,Rug,wool,54.01
+2078,Vase,glass,61.14
+2079,Blanket,linen,68.27
+2080,Stool,pine,75.40
+2081,Mug,stoneware,82.53
+2082,Teapot,cast iron,89.66
+2083,Basket,willow,6.79
+2084,Candle,beeswax,13.92
+2085,Clock,walnut,20.05
+2086,Mirror,round,27.18
+2087,Rug,wool,34.31
+2088,Vase,glass,41.44
+2089,Blanket,linen,48.57
+2090,Stool,pine,55.70
+2091,Mug,stoneware,62.83
+2092,Teapot,cast iron,69.96
+2093,Basket,willow,76.09
+2094,Candle,beeswax,83.22
+2095,Clock,walnut,90.35
+2096,Mirror,round,7.48
+2097,Rug,wool,14.61
+2098,Vase,glass,21.74
+2099,Blanket,linen,28.87
+2100,Stool,pine,35.00
+2101,Mug,stoneware,42.13
+2102,Teapot,cast iron,49.26
+2103,Basket,willow,56.39
+2104,Candle,beeswax,63.52
+2105,Clock,walnut,70.65
+2106,Mirror,round,77.78
+2107,Rug,wool,84.91
+2108,Vase,glass,91.04
+2109,Blanket,linen,8.17
+2110,Stool,pine,15.30
+2111,Mug,stoneware,22.43
+2112,Teapot,cast iron,29.56
+2113,Basket,willow,36.69
+2114,Candle,beeswax,43.82
+2115,Clock,walnut,50.95
+2116,Mirror,round,57.08
+2117,Rug,wool,64.21
+2118,Vase,glass,71.34
+2119,Blanket,linen,78.47
+2120,Stool,pine,85.60
+2121,Mug,stoneware,92.73
+2122,Teapot,cast iron,9.86
+2123,Basket,willow,16.99
+2124,Candle,beeswax,23.12
+2125,Clock,walnut,30.25
+2126,Mirror,round,37.38
+2127,Rug,wool,44.51
+2128,Vase,glass,51.64
+2129,Blanket,linen,58.77
+2130,Stool,pine,65.90
+2131,Mug,stoneware,72.03
+2132,Teapot,cast iron,79.16
+2133,Basket,willow,86.29
+2134,Candle,beeswax,93.42
+2135,Clock,walnut,10.55
+2136,Mirror,round,17.68
+2137,Rug,wool,24.81
+2138,Vase,glass,31.94
+2139,Blanket,linen,38.07
+2140,Stool,pine,45.20
+2141,Mug,stoneware,52.33
+2142,Teapot,cast iron,59.46
+2143,Basket,willow,66.59
+2144,Candle,beeswax,73.72
+2145,Clock,walnut,80.85
+2146,Mirror,round,87.98
+2147,Rug,wool,94.11
+2148,Vase,glass,11.24
+2149,Blanket,linen,18.37
+2150,Stool,pine,25.50
+2151,Mug,stoneware,32.63
+2152,Teapot,cast iron,39.76
+2153,Basket,willow,46.89
+2154,Candle,beeswax,53.02
+2155,Clock,walnut,60.15
+2156,Mirror,round,67.28
+2157,Rug,wool,74.41
+2158,Vase,glass,81.54
+2159,Blanket,linen,88.67
+2160,Stool,pine,5.80
+2161,Mug,stoneware,12.93
+2162,Teapot,cast iron,19.06
+2163,Basket,willow,26.19
+2164,Candle,beeswax,33.32
+2165,Clock,walnut,40.45
+2166,Mirror,round,47.58
+2167,Rug,wool,54.71
+2168,Vase,glass,61.84
+2169,Blanket,linen,68.97
+2170,Stool,pine,75.10
+2171,Mug,stoneware,82.23
+2172,Teapot,cast iron,89.36
+2173,Basket,willow,6.49
+2174,Candle,beeswax,13.62
+2175,Clock,walnut,20.75
+2176,Mirror,round,27.88
+2177,Rug,wool,34.01
+2178,Vase,glass,41.14
+2179,Blanket,linen,48.27
+2180,Stool,pine,55.40
+2181,Mug,stoneware,62.53
+2182,Teapot,cast iron,69.66
+2183,Basket,willow,76.79
+2184,Candle,beeswax,83.92
+2185,Clock,walnut,90.05
+2186,Mirror,round,7.18
+2187,Rug,wool,14.31
+2188,Vase,glass,21.44
+2189,Blanket,linen,28.57
+2190,Stool,pine,35.70
+2191,Mug,stoneware,42.83
+2192,Teapot,cast iron,49.96
+2193,Basket,willow,56.09
+2194,Candle,beeswax,63.22
+2195,Clock,walnut,70.35
+2196,Mirror,round,77.48
+2197,Rug,wool,84.61
+2198,Vase,glass,91.74
+2199,Blanket,linen,8.87
+2200,Stool,pine,15.00
+2201,Mug,stoneware,22.13
+2202,Teapot,cast iron,29.26
+2203,Basket,willow,36.39
+2204,Candle,beeswax,43.52
+2205,Clock,walnut,50.65
+2206,Mirror,round,57.78
+2207,Rug,wool,64.91
+2208,Vase,glass,71.04
+2209,Blanket,linen,78.17
+2210,Stool,pine,85.30
+2211,Mug,stoneware,92.43
+2212,Teapot,cast iron,9.56
+2213,Basket,willow,16.69
+2214,Candle,beeswax,23.82
+2215,Clock,walnut,30.95
+2216,Mirror,round,37.08
+2217,Rug,wool,44.21
+2218,Vase,glass,51.34
+2219,Blanket,linen,58.47
+2220,Stool,pine,65.60
+2221,Mug,stoneware,72.73
+2222,Teapot,cast iron,79.86
+2223,Basket,willow,86.99
+2224,Candle,beeswax,93.12
+2225,Clock,walnut,10.25
+2226,Mirror,round,17.38
+2227,Rug,wool,24.51
+2228,Vase,glass,31.64
+2229,Blanket,linen,38.77
+2230,Stool,pine,45.90
+2231,Mug,stoneware,52.03
+2232,Teapot,cast iron,59.16
+2233,Basket,willow,66.29
+2234,Candle,beeswax,73.42
+2235,Clock,walnut,80.55
+2236,Mirror,round,87.68
+2237,Rug,wool,94.81
+2238,Vase,glass,11.94
+2239,Blanket,linen,18.07
+2240,Stool,pine,25.20
+2241,Mug,stoneware,32.33
+2242,Teapot,cast iron,39.46
+2243,Basket,willow,46.59
+2244,Candle,beeswax,53.72
+2245,Clock,walnut,60.85
+2246,Mirror,round,67.98
+2247,Rug,wool,74.11
+2248,Vase,glass,81.24
+2249,Blanket,linen,88.37
+2250,Stool,pine,5.50
+2251,Mug,stoneware,12.63
+2252,Teapot,cast iron,19.76
+2253,Basket,willow,26.89
+2254,Candle,beeswax,33.02
+2255,Clock,walnut,40.15
+2256,Mirror,round,47.28
+2257,Rug,wool,54.41
+2258,Vase,glass,61.54
+2259,Blanket,linen,68.67
+2260,Stool,pine,75.80
+2261,Mug,stoneware,82.93
+2262,Teapot,cast iron,89.06
+2263,Basket,willow,6.19
+2264,Candle,beeswax,13.32
+2265,Clock,walnut,20.45
+2266,Mirror,round,27.58
+2267,Rug,wool,34.71
+2268,Vase,glass,41.84
+2269,Blanket,linen,48.97
+2270,Stool,pine,55.10
+2271,Mug,stoneware,62.23
+2272,Teapot,cast iron,69.36
+2273,Basket,willow,76.49
+2274,Candle,beeswax,83.62
+2275,Clock,walnut,90.75
+2276,Mirror,round,7.88
+2277,Rug,wool,14.01
+2278,Vase,glass,21.14
+2279,Blanket,linen,28.27
+2280,Stool,pine,35.40
+2281,Mug,stoneware,42.53
+2282,Teapot,cast iron,49.66
+2283,Basket,willow,56.79
+2284,Candle,beeswax,63.92
+2285,Clock,walnut,70.05
+2286,Mirror,round,77.18
+2287,Rug,wool,84.31
+2288,Vase,glass,91.44
+2289,Blanket,linen,8.57
+2290,Stool,pine,15.70
+2291,Mug,stoneware,22.83
+2292,Teapot,cast iron,29.96
+2293,Basket,willow,36.09
+2294,Candle,beeswax,43.22
+2295,Clock,walnut,50.35
+2296,Mirror,round,57.48
+2297,Rug,wool,64.61
+2298,Vase,glass,71.74
+2299,Blanket,linen,78.87
+2300,Stool,pine,85.00
+2301,Mug,stoneware,92.13
+2302,Teapot,cast iron,9.26
+2303,Basket,willow,16.39
+2304,Candle,beeswax,23.52
+2305,Clock,walnut,30.65
+2306,Mirror,round,37.78
+2307,Rug,wool,44.91
+2308,Vase,glass,51.04
+2309,Blanket,linen,58.17
+2310,Stool,pine,65.30
+2311,Mug,stoneware,72.43
+2312,Teapot,cast iron,79.56
+2313,Basket,willow,86.69
+2314,Candle,beeswax,93.82
+2315,Clock,walnut,10.95
+2316,Mirror,round,17.08
+2317,Rug,wool,24.21
+2318,Vase,glass,31.34
+2319,Blanket,linen,38.47
+2320,Stool,pine,45.60
+2321,Mug,stoneware,52.73
+2322,Teapot,cast iron,59.86
+2323,Basket,willow,66.99
+2324,Candle,beeswax,73.12
+2325,Clock,walnut,80.25
+2326,Mirror,round,87.38
+2327,Rug,wool,94.51
+2328,Vase,glass,11.64
+2329,Blanket,linen,18.77
+2330,Stool,pine,25.90
+2331,Mug,stoneware,32.03
+2332,Teapot,cast iron,39.16
+2333,Basket,willow,46.29
+2334,Candle,beeswax,53.42
+2335,Clock,walnut,60.55
+2336,Mirror,round,67.68
+2337,Rug,wool,74.81
+2338,Vase,glass,81.94
+2339,Blanket,linen,88.07
+2340,Stool,pine,5.20
+2341,Mug,stoneware,12.33
+2342,Teapot,cast iron,19.46
+2343,Basket,willow,26.59
+2344,Candle,beeswax,33.72
+2345,Clock,walnut,40.85
+2346,Mirror,round,47.98
+2347,Rug,wool,54.11
+2348,Vase,glass,61.24
+2349,Blanket,linen,68.37
+2350,Stool,pine,75.50
+2351,Mug,stoneware,82.63
+2352,Teapot,cast iron,89.76
+2353,Basket,willow,6.89
+2354,Candle,beeswax,13.02
+2355,Clock,walnut,20.15
+2356,Mirror,round,27.28
+2357,Rug,wool,34.41
+2358,Vase,glass,41.54
+2359,Blanket,linen,48.67
+2360,Stool,pine,55.80
+2361,Mug,stoneware,62.93
+2362,Teapot,cast iron,69.06
+2363,Basket,willow,76.19
+2364,Candle,beeswax,83.32
+2365,Clock,walnut,90.45
+2366,Mirror,round,7.58
+2367,Rug,wool,14.71
+2368,Vase,glass,21.84
+2369,Blanket,linen,28.97
+2370,Stool,pine,35.10
+2371,Mug,stoneware,42.23
+2372,Teapot,cast iron,49.36
+2373,Basket,willow,56.49
+2374,Candle,beeswax,63.62
+2375,Clock,walnut,70.75
+2376,Mirror,round,77.88
+2377,Rug,wool,84.01
+2378,Vase,glass,91.14
+2379,Blanket,linen,8.27
+2380,Stool,pine,15.40
+2381,Mug,stoneware,22.53
+2382,Teapot,cast iron,29.66
+2383,Basket,willow,36.79
+2384,Candle,beeswax,43.92
+2385,Clock,walnut,50.05
+2386,Mirror,round,57.18
+2387,Rug,wool,64.31
+2388,Vase,glass,71.44
+2389,Blanket,linen,78.57
+2390,Stool,pine,85.70
+2391,Mug,stoneware,92.83
+2392,Teapot,cast iron,9.96
+2393,Basket,willow,16.09
+2394,Candle,beeswax,23.22
+2395,Clock,walnut,30.35
+2396,Mirror,round,37.48
+2397,Rug,wool,44.61
+2398,Vase,glass,51.74
+2399,Blanket,linen,58.87
+2400,Stool,pine,65.00
+2401,Mug,stoneware,72.13
+2402,Teapot,cast iron,79.26
+2403,Basket,willow,86.39
+2404,Candle,beeswax,93.52
+2405,Clock,walnut,10.65
+2406,Mirror,round,17.78
+2407,Rug,wool,24.91
+2408,Vase,glass,31.04
+2409,Blanket,linen,38.17
+2410,Stool,pine,45.30
+2411,Mug,stoneware,52.43
+2412,Teapot,cast iron,59.56
+2413,Basket,willow,66.69
+2414,Candle,beeswax,73.82
+2415,Clock,walnut,80.95
+2416,Mirror,round,87.08
+2417,Rug,wool,94.21
+2418,Vase,glass,11.34
+2419,Blanket,linen,18.47
+2420,Stool,pine,25.60
+2421,Mug,stoneware,32.73
+2422,Teapot,cast iron,39.86
+2423,Basket,willow,46.99
+2424,Candle,beeswax,53.12
+2425,Clock,walnut,60.25
+2426,Mirror,round,67.38
+2427,Rug,wool,74.51
+2428,Vase,glass,81.64
+2429,Blanket,linen,88.77
+2430,Stool,pine,5.90
+2431,Mug,stoneware,12.03
+2432,Teapot,cast iron,19.16
+2433,Basket,willow,26.29
+2434,Candle,beeswax,33.42
+2435,Clock,walnut,40.55
+2436,Mirror,round,47.68
+2437,Rug,wool,54.81
+2438,Vase,glass,61.94
+2439,Blanket,linen,68.07
+2440,Stool,pine,75.20
+2441,Mug,stoneware,82.33
+2442,Teapot,cast iron,89.46
+2443,Basket,willow,6.59
+2444,Candle,beeswax,13.72
+2445,Clock,walnut,20.85
+2446,Mirror,round,27.98
+2447,Rug,wool,34.11
+2448,Vase,glass,41.24
+2449,Blanket,linen,48.37
+2450,Stool,pine,55.50
+2451,Mug,stoneware,62.63
+2452,Teapot,cast iron,69.76
+2453,Basket,willow,76.89
+2454,Candle,beeswax,83.02
+2455,Clock,walnut,90.15
+2456,Mirror,round,7.28
+2457,Rug,wool,14.41
+2458,Vase,glass,21.54
+2459,Blanket,linen,28.67
+2460,Stool,pine,35.80
+2461,Mug,stoneware,42.93
+2462,Teapot,cast iron,49.06
+2463,Basket,willow,56.19
+2464,Candle,beeswax,63.32
+2465,Clock,walnut,70.45
+2466,Mirror,round,77.58
+2467,Rug,wool,84.71
+2468,Vase,glass,91.84
+2469,Blanket,linen,8.97
+2470,Stool,pine,15.10
+2471,Mug,stoneware,22.23
+2472,Teapot,cast iron,29.36
+2473,Basket,willow,36.49
+2474,Candle,beeswax,43.62
+2475,Clock,walnut,50.75
+2476,Mirror,round,57.88
+2477,Rug,wool,64.01
+2478,Vase,glass,71.14
+2479,Blanket,linen,78.27
+2480,Stool,pine,85.40
+2481,Mug,stoneware,92.53
+2482,Teapot,cast iron,9.66
+2483,Basket,willow,16.79
+2484,Candle,beeswax,23.92
+2485,Clock,walnut,30.05
+2486,Mirror,round,37.18
+2487,Rug,wool,44.31
+2488,Vase,glass,51.44
+2489,Blanket,linen,58.57
+2490,Stool,pine,65.70
+2491,Mug,stoneware,72.83
+2492,Teapot,cast iron,79.96
+2493,Basket,willow,86.09
+2494,Candle,beeswax,93.22
+2495,Clock,walnut,10.35
+2496,Mirror,round,17.48
+2497,Rug,wool,24.61
+2498,Vase,glass,31.74
+2499,Blanket,linen,38.87
+2500,Stool,pine,45.00
+2501,Mug,stoneware,52.13
+2502,Teapot,cast iron,59.26
+2503,Basket,willow,66.39
+2504,Candle,beeswax,73.52
+2505,Clock,walnut,80.65
+2506,Mirror,round,87.78
+2507,Rug,wool,94.91
+2508,Vase,glass,11.04
+2509,Blanket,linen,18.17
+2510,Stool,pine,25.30
+2511,Mug,stoneware,32.43
+2512,Teapot,cast iron,39.56
+2513,Basket,willow,46.69
+2514,Candle,beeswax,53.82
+2515,Clock,walnut,60.95
+2516,Mirror,round,67.08
+2517,Rug,wool,74.21
+2518,Vase,glass,81.34
+2519,Blanket,linen,88.47
+2520,Stool,pine,5.60
+2521,Mug,stoneware,12.73
+2522,Teapot,cast iron,19.86
+2523,Basket,willow,26.99
+2524,Candle,beeswax,33.12
+2525,Clock,walnut,40.25
+2526,Mirror,round,47.38
+2527,Rug,wool,54.51
+2528,Vase,glass,61.64
+2529,Blanket,linen,68.77
+2530,Stool,pine,75.90
+2531,Mug,stoneware,82.03
+2532,Teapot,cast iron,89.16
+2533,Basket,willow,6.29
+2534,Candle,beeswax,13.42
+2535,Clock,walnut,20.55
+2536,Mirror,round,27.68
+2537,Rug,wool,34.81
+2538,Vase,glass,41.94
+2539,Blanket,linen,48.07
+2540,Stool,pine,55.20
+2541,Mug,stoneware,62.33
+2542,Teapot,cast iron,69.46
+2543,Basket,willow,76.59
+2544,Candle,beeswax,83.72
+2545,Clock,walnut,90.85
+2546,Mirror,round,7.98
+2547,Rug,wool,14.11
+2548,Vase,glass,21.24
+2549,Blanket,linen,28.37
+2550,Stool,pine,35.50
+2551,Mug,stoneware,42.63
+2552,Teapot,cast iron,49.76
+2553,Basket,willow,56.89
+2554,Candle,beeswax,63.02
+2555,Clock,walnut,70.15
+2556,Mirror,round,77.28
+2557,Rug,wool,84.41
+2558,Vase,glass,91.54
+2559,Blanket,linen,8.67
+2560,Stool,pine,15.80
+2561,Mug,stoneware,22.93
+2562,Teapot,cast iron,29.06
+2563,Basket,willow,36.19
+2564,Candle,beeswax,43.32
+2565,Clock,walnut,50.45
+2566,Mirror,round,57.58
+2567,Rug,wool,64.71
+2568,Vase,glass,71.84
+2569,Blanket,linen,78.97
+2570,Stool,pine,85.10
+2571,Mug,stoneware,92.23
+2572,Teapot,cast iron,9.36
+2573,Basket,willow,16.49
+2574,Candle,beeswax,23.62
+2575,Clock,walnut,30.75
+2576,Mirror,round,37.88
+2577,Rug,wool,44.01
+2578,Vase,glass,51.14
+2579,Blanket,linen,58.27
+2580,Stool,pine,65.40
+2581,Mug,stoneware,72.53
+2582,Teapot,cast iron,79.66
+2583,Basket,willow,86.79
+2584,Candle,beeswax,93.92
+2585,Clock,walnut,10.05
+2586,Mirror,round,17.18
+2587,Rug,wool,24.31
+2588,Vase,glass,31.44
+2589,Blanket,linen,38.57
+2590,Stool,pine,45.70
+2591,Mug,stoneware,52.83
+2592,Teapot,cast iron,59.96
+2593,Basket,willow,66.09
+2594,Candle,beeswax,73.22
+2595,Clock,walnut,80.35
+2596,Mirror,round,87.48
+2597,Rug,wool,94.61
+2598,Vase,glass,11.74
+2599,Blanket,linen,18.87
+2600,Stool,pine,25.00
+2601,Mug,stoneware,32.13
+2602,Teapot,cast iron,39.26
+2603,Basket,willow,46.39
+2604,Candle,beeswax,53.52
+2605,Clock,walnut,60.65
+2606,Mirror,round,67.78
+2607,Rug,wool,74.91
+2608,Vase,glass,81.04
+2609,Blanket,linen,88.17
+2610,Stool,pine,5.30
+2611,Mug,stoneware,12.43
+2612,Teapot,cast iron,19.56
+2613,Basket,willow,26.69
+2614,Candle,beeswax,33.82
+2615,Clock,walnut,40.95
+2616,Mirror,round,47.08
+2617,Rug,wool,54.21
+2618,Vase,glass,61.34
+2619,Blanket,linen,68.47
+2620,Stool,pine,75.60
+2621,Mug,stoneware,82.73
+2622,Teapot,cast iron,89.86
+2623,Basket,willow,6.99
+2624,Candle,beeswax,13.12
+2625,Clock,walnut,20.25
+2626,Mirror,round,27.38
+2627,Rug,wool,34.51
+2628,Vase,glass,41.64
+2629,Blanket,linen,48.77
+2630,Stool,pine,55.90
+2631,Mug,stoneware,62.03
+2632,Teapot,cast iron,69.16
+2633,Basket,willow,76.29
+2634,Candle,beeswax,83.42
+2635,Clock,walnut,90.55
+2636,Mirror,round,7.68
+2637,Rug,wool,14.81
+2638,Vase,glass,21.94
+2639,Blanket,linen,28.07
+2640,Stool,pine,35.20
+2641,Mug,stoneware,42.33
+2642,Teapot,cast iron,49.46
+2643,Basket,willow,56.59
+2644,Candle,beeswax,63.72
+2645,Clock,walnut,70.85
+2646,Mirror,round,77.98
+2647,Rug,wool,84.11
+2648,Vase,glass,91.24
+2649,Blanket,linen,8.37
+2650,Stool,pine,15.50
+2651,Mug,stoneware,22.63
+2652,Teapot,cast iron,29.76
+2653,Basket,willow,36.89
+2654,Candle,beeswax,43.02
+2655,Clock,walnut,50.15
+2656,Mirror,round,57.28
+2657,Rug,wool,64.41
+2658,Vase,glass,71.54
+2659,Blanket,linen,78.67
+2660,Stool,pine,85.80
+2661,Mug,stoneware,92.93
+2662,Teapot,cast iron,9.06
+2663,Basket,willow,16.19
+2664,Candle,beeswax,23.32
+2665,Clock,walnut,30.45
+2666,Mirror,round,37.58
+2667,Rug,wool,44.71
+2668,Vase,glass,51.84
+2669,Blanket,linen,58.97
+2670,Stool,pine,65.10
+2671,Mug,stoneware,72.23
+2672,Teapot,cast iron,79.36
+2673,Basket,willow,86.49
+2674,Candle,beeswax,93.62
+2675,Clock,walnut,10.75
+2676,Mirror,round,17.88
+2677,Rug,wool,24.01
+2678,Vase,glass,31.14
+2679,Blanket,linen,38.27
+2680,Stool,pine,45.40
+2681,Mug,stoneware,52.53
+2682,Teapot,cast iron,59.66
+2683,Basket,willow,66.79
+2684,Candle,beeswax,73.92
+2685,Clock,walnut,80.05
+2686,Mirror,round,87.18
+2687,Rug,wool,94.31
+2688,Vase,glass,11.44
+2689,Blanket,linen,18.57
+2690,Stool,pine,25.70
+2691,Mug,stoneware,32.83
+2692,Teapot,cast iron,39.96
+2693,Basket,willow,46.09
+2694,Candle,beeswax,53.22
+2695,Clock,walnut,60.35
+2696,Mirror,round,67.48
+2697,Rug,wool,74.61
+2698,Vase,glass,81.74
+2699,Blanket,linen,88.87
+2700,Stool,pine,5.00
+2701,Mug,stoneware,12.13
+2702,Teapot,cast iron,19.26
+2703,Basket,willow,26.39
+2704,Candle,beeswax,33.52
+2705,Clock,walnut,40.65
+2706,Mirror,round,47.78
+2707,Rug,wool,54.91
+2708,Vase,glass,61.04
+2709,Blanket,linen,68.17
+2710,Stool,pine,75.30
+2711,Mug,stoneware,82.43
+2712,Teapot,cast iron,89.56
+2713,Basket,willow,6.69
+2714,Candle,beeswax,13.82
+2715,Clock,walnut,20.95
+2716,Mirror,round,27.08
+2717,Rug,wool,34.21
+2718,Vase,glass,41.34
+2719,Blanket,linen,48.47
+2720,Stool,pine,55.60
+2721,Mug,stoneware,62.73
+2722,Teapot,cast iron,69.86
+2723,Basket,willow,76.99
+2724,Candle,beeswax,83.12
+2725,Clock,walnut,90.25
+2726,Mirror,round,7.38
+2727,Rug,wool,14.51
+2728,Vase,glass,21.64
+2729,Blanket,linen,28.77
+2730,Stool,pine,35.90
+2731,Mug,stoneware,42.03
+2732,Teapot,cast iron,49.16
+2733,Basket,willow,56.29
+2734,Candle,beeswax,63.42
+2735,Clock,walnut,70.55
+2736,Mirror,round,77.68
+2737,Rug,wool,84.81
+2738,Vase,glass,91.94
+2739,Blanket,linen,8.07
+2740,Stool,pine,15.20
+2741,Mug,stoneware,22.33
+2742,Teapot,cast iron,29.46
+2743,Basket,willow,36.59
+2744,Candle,beeswax,43.72
+2745,Clock,walnut,50.85
+2746,Mirror,round,57.98
+2747,Rug,wool,64.11
+2748,Vase,glass,71.24
+2749,Blanket,linen,78.37
+2750,Stool,pine,85.50
+2751,Mug,stoneware,92.63
+2752,Teapot,cast iron,9.76
+2753,Basket,willow,16.89
+2754,Candle,beeswax,23.02
+2755,Clock,walnut,30.15
+2756,Mirror,round,37.28
+2757,Rug,wool,44.41
+2758,Vase,glass,51.54
+2759,Blanket,linen,58.67
+2760,Stool,pine,65.80
+2761,Mug,stoneware,72.93
+2762,Teapot,cast iron,79.06
+2763,Basket,willow,86.19
+2764,Candle,beeswax,93.32
+2765,Clock,walnut,10.45
+2766,Mirror,round,17.58
+2767,Rug,wool,24.71
+2768,Vase,glass,31.84
+2769,Blanket,linen,38.97
+2770,Stool,pine,45.10
+2771,Mug,stoneware,52.23
+2772,Teapot,cast iron,59.36
+2773,Basket,willow,66.49
+2774,Candle,beeswax,73.62
+2775,Clock,walnut,80.75
+2776,Mirror,round,87.88
+2777,Rug,wool,94.01
+2778,Vase,glass,11.14
+2779,Blanket,linen,18.27
+2780,Stool,pine,25.40
+2781,Mug,stoneware,32.53
+2782,Teapot,cast iron,39.66
+2783,Basket,willow,46.79
+2784,Candle,beeswax,53.92
+2785,Clock,walnut,60.05
+2786,Mirror,round,67.18
+2787,Rug,wool,74.31
+2788,Vase,glass,81.44
+2789,Blanket,linen,88.57
+2790,Stool,pine,5.70
+2791,Mug,stoneware,12.83
+2792,Teapot,cast iron,19.96
+2793,Basket,willow,26.09
+2794,Candle,beeswax,33.22
+2795,Clock,walnut,40.35
+2796,Mirror,round,47.48
+2797,Rug,wool,54.61
+2798,Vase,glass,61.74
+2799,Blanket,linen,68.87
+2800,Stool,pine,75.00
+2801,Mug,stoneware,82.13
+2802,Teapot,cast iron,89.26
+2803,Basket,willow,6.39
+2804,Candle,beeswax,13.52
+2805,Clock,walnut,20.65
+2806,Mirror,round,27.78
+2807,Rug,wool,34.91
+2808,Vase,glass,41.04
+2809,Blanket,linen,48.17
+2810,Stool,pine,55.30
+2811,Mug,stoneware,62.43
+2812,Teapot,cast iron,69.56
+2813,Basket,willow,76.69
+2814,Candle,beeswax,83.82
+2815,Clock,walnut,90.95
+2816,Mirror,round,7.08
+2817,Rug,wool,14.21
+2818,Vase,glass,21.34
+2819,Blanket,linen,28.47
+2820,Stool,pine,35.60
+2821,Mug,stoneware,42.73
+2822,Teapot,cast iron,49.86
+2823,Basket,willow,56.99
+2824,Candle,beeswax,63.12
+2825,Clock,walnut,70.25
+2826,Mirror,round,77.38
+2827,Rug,wool,84.51
+2828,Vase,glass,91.64
+2829,Blanket,linen,8.77
+2830,Stool,pine,15.90
+2831,Mug,stoneware,22.03
+2832,Teapot,cast iron,29.16
+2833,Basket,willow,36.29
+2834,Candle,beeswax,43.42
+2835,Clock,walnut,50.55
+2836,Mirror,round,57.68
+2837,Rug,wool,64.81
+2838,Vase,glass,71.94
+2839,Blanket,linen,78.07
+2840,Stool,pine,85.20
+2841,Mug,stoneware,92.33
+2842,Teapot,cast iron,9.46
+2843,Basket,willow,16.59
+2844,Candle,beeswax,23.72
+2845,Clock,walnut,30.85
+2846,Mirror,round,37.98
+2847,Rug,wool,44.11
+2848,Vase,glass,51.24
+2849,Blanket,linen,58.37
+2850,Stool,pine,65.50
+2851,Mug,stoneware,72.63
+2852,Teapot,cast iron,79.76
+2853,Basket,willow,86.89
+2854,Candle,beeswax,93.02
+2855,Clock,walnut,10.15
+2856,Mirror,round,17.28
+2857,Rug,wool,24.41
+2858,Vase,glass,31.54
+2859,Blanket,linen,38.67
+2860,Stool,pine,45.80
+2861,Mug,stoneware,52.93
+2862,Teapot,cast iron,59.06
+2863,Basket,willow,66.19
+2864,Candle,beeswax,73.32
+2865,Clock,walnut,80.45
+2866,Mirror,round,87.58
+2867,Rug,wool,94.71
+2868,Vase,glass,11.84
+2869,Blanket,linen,18.97
+2870,Stool,pine,25.10
+2871,Mug,stoneware,32.23
+2872,Teapot,cast iron,39.36
+2873,Basket,willow,46.49
+2874,Candle,beeswax,53.62
+2875,Clock,walnut,60.75
+2876,Mirror,round,67.88
+2877,Rug,wool,74.01
+2878,Vase,glass,81.14
+2879,Blanket,linen,88.27
+2880,Stool,pine,5.40
+2881,Mug,stoneware,12.53
+2882,Teapot,cast iron,19.66
+2883,Basket,willow,26.79
+2884,Candle,beeswax,33.92
+2885,Clock,walnut,40.05
+2886,Mirror,round,47.18
+2887,Rug,wool,54.31
+2888,Vase,glass,61.44
+2889,Blanket,linen,68.57
+2890,Stool,pine,75.70
+2891,Mug,stoneware,82.83
+2892,Teapot,cast iron,89.96
+2893,Basket,willow,6.09
+2894,Candle,beeswax,13.22
+2895,Clock,walnut,20.35
+2896,Mirror,round,27.48
+2897,Rug,wool,34.61
+2898,Vase,glass,41.74
+2899,Blanket,linen,48.87
+2900,Stool,pine,55.00
+2901,Mug,stoneware,62.13
+2902,Teapot,cast iron,69.26
+2903,Basket,willow,76.39
+2904,Candle,beeswax,83.52
+2905,Clock,walnut,90.65
+2906,Mirror,round,7.78
+2907,Rug,wool,14.91
+2908,Vase,glass,21.04
+2909,Blanket,linen,28.17
+2910,Stool,pine,35.30
+2911,Mug,stoneware,42.43
+2912,Teapot,cast iron,49.56
+2913,Basket,willow,56.69
+2914,Candle,beeswax,63.82
+2915,Clock,walnut,70.95
+2916,Mirror,round,77.08
+2917,Rug,wool,84.21
+2918,Vase,glass,91.34
+2919,Blanket,linen,8.47
+2920,Stool,pine,15.60
+2921,Mug,stoneware,22.73
+2922,Teapot,cast iron,29.86
+2923,Basket,willow,36.99
+2924,Candle,beeswax,43.12
+2925,Clock,walnut,50.25
+2926,Mirror,round,57.38
+2927,Rug,wool,64.51
+2928,Vase,glass,71.64
+2929,Blanket,linen,78.77
+2930,Stool,pine,85.90
+2931,Mug,stoneware,92.03
+2932,Teapot,cast iron,9.16
+2933,Basket,willow,16.29
+2934,Candle,beeswax,23.42
+2935,Clock,walnut,30.55
+2936,Mirror,round,37.68
+2937,Rug,wool,44.81
+2938,Vase,glass,51.94
+2939,Blanket,linen,58.07
+2940,Stool,pine,65.20
+2941,Mug,stoneware,72.33
+2942,Teapot,cast iron,79.46
+2943,Basket,willow,86.59
+2944,Candle,beeswax,93.72
+2945,Clock,walnut,10.85
+2946,Mirror,round,17.98
+2947,Rug,wool,24.11
+2948,Vase,glass,31.24
+2949,Blanket,linen,38.37
+2950,Stool,pine,45.50
+2951,Mug,stoneware,52.63
+2952,Teapot,cast iron,59.76
+2953,Basket,willow,66.89
+2954,Candle,beeswax,73.02
+2955,Clock,walnut,80.15
+2956,Mirror,round,87.28
+2957,Rug,wool,94.41
+2958,Vase,glass,11.54
+2959,Blanket,linen,18.67
+2960,Stool,pine,25.80
+2961,Mug,stoneware,32.93
+2962,Teapot,cast iron,39.06
+2963,Basket,willow,46.19
+2964,Candle,beeswax,53.32
+2965,Clock,walnut,60.45
+2966,Mirror,round,67.58
+2967,Rug,wool,74.71
+2968,Vase,glass,81.84
+2969,Blanket,linen,88.97
+2970,Stool,pine,5.10
+2971,Mug,stoneware,12.23
+2972,Teapot,cast iron,19.36
+2973,Basket,willow,26.49
+2974,Candle,beeswax,33.62
+2975,Clock,walnut,40.75
+2976,Mirror,round,47.88
+2977,Rug,wool,54.01
+2978,Vase,glass,61.14
+2979,Blanket,linen,68.27
+2980,Stool,pine,75.40
+2981,Mug,stoneware,82.53
+2982,Teapot,cast iron,89.66
+2983,Basket,willow,6.79
+2984,Candle,beeswax,13.92
+2985,Clock,walnut,20.05
+2986,Mirror,round,27.18
+2987,Rug,wool,34.31
+2988,Vase,glass,41.44
+2989,Blanket,linen,48.57
+2990,Stool,pine,55.70
+2991,Mug,stoneware,62.83
+2992,Teapot,cast iron,69.96
+2993,Basket,willow,76.09
+2994,Candle,beeswax,83.22
+2995,Clock,walnut,90.35
+2996,Mirror,round,7.48
+2997,Rug,wool,14.61
+2998,Vase,glass,21.74
+2999,Blanket,linen,28.87
+3000,Stool,pine,35.00

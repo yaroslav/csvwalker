@@ -1,0 +1,3 @@
+# The samples the tests read byte for byte: never converted to other line
+# ends.
+tests/fixtures/** -text

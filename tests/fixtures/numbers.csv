@@ -1,0 +1,5 @@
+sensor,reading,total,factor,note
+A-12,-1.5,"1,234.50",1e-3,calibrated
+A-13,2.25,"12,000.00",2e-3,
+B-01,,980.10,1.5e-2,dusty
+B-02,0.75,"1,100.00",3e-3,ok
